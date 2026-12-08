@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pousada Vento de Geribá — Pousada em Geribá, Búzios — reserva direta | Modelo Caravela</title>
+<meta name="description" content="Modelo de site para pousada em Búzios: quartos, diárias e reserva direta no WhatsApp, sem comissão de plataforma.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Cpath d='M16 4L19 13L28 16L19 19L16 28L13 19L4 16L13 13Z' fill='%23ABEAEC'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fdf9f1; --surface:#ffffff; --ink:#173b3a; --muted:#5d7370;
+  --brand:#0e7c74; --brand2:#0a5c57; --accent:#f4c95d; --onbrand:#ffffff;
+  --line:#e9dec9; --radius:20px;
+  --font-display:Georgia,'Playfair Display','Times New Roman',serif; --font-body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --wa:#1faa55; --wa-dark:#128c4a;
+  --shadow:0 18px 40px -18px rgba(16,24,32,.28);
+  --shadow-sm:0 8px 22px -10px rgba(16,24,32,.25);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+::selection{background:var(--accent);color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* faixa de modelo demonstrativo */
+.demo-strip{background:#111;color:#f5f1e8;font-size:.8rem;padding:.5rem 0;text-align:center;letter-spacing:.02em}
+.demo-strip strong{color:#ABEAEC;font-weight:700}
+.demo-strip a{text-decoration:underline;text-underline-offset:3px}
+
+/* cabeçalho */
+.topo{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topo-in{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:.01em}
+.logo-marca{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:var(--onbrand);flex:none;box-shadow:var(--shadow-sm)}
+.logo small{display:block;font-family:var(--font-body);font-weight:500;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.nav{display:none;margin-left:auto;gap:1.6rem;font-size:.95rem;font-weight:600}
+.nav a{opacity:.85;transition:opacity .2s}
+.nav a:hover{opacity:1;color:var(--brand)}
+.topo-cta{margin-left:auto}
+.nav + .topo-cta{margin-left:0}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:.55rem;border:0;border-radius:999px;padding:.85rem 1.5rem;font-weight:700;font-size:1rem;transition:transform .18s,box-shadow .18s,background .18s;line-height:1.2}
+.btn:active{transform:scale(.98)}
+.btn-brand{background:var(--brand);color:var(--onbrand);box-shadow:var(--shadow-sm)}
+.btn-brand:hover{background:var(--brand2);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-wa:hover{background:var(--wa-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-sm{padding:.6rem 1.1rem;font-size:.9rem}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:2.6rem 0 3rem}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 0%,color-mix(in srgb,var(--accent) 34%,transparent),transparent 70%),radial-gradient(50% 40% at 0% 100%,color-mix(in srgb,var(--brand) 16%,transparent),transparent 70%);pointer-events:none}
+.hero-in{position:relative;display:grid;gap:2rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,transparent);border:1px solid color-mix(in srgb,var(--brand) 25%,transparent);padding:.4rem .9rem;border-radius:999px}
+h1{font-family:var(--font-display);font-size:clamp(2rem,6.2vw,3.4rem);line-height:1.12;font-weight:800;letter-spacing:-.01em;margin:1rem 0 .9rem}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.lead{font-size:1.08rem;color:var(--muted);max-width:34rem}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.42rem .85rem}
+.chip svg{width:15px;height:15px;color:var(--brand)}
+.hero-art{position:relative;border-radius:calc(var(--radius) + 10px);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--surface)}
+.hero-art svg{width:100%;height:auto}
+.flutua{position:absolute;display:flex;align-items:center;gap:.6rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow-sm);font-size:.85rem;font-weight:700;animation:flutua 5s ease-in-out infinite}
+.flutua small{display:block;font-weight:500;color:var(--muted);font-size:.72rem}
+.flutua-1{top:14px;left:14px}
+.flutua-2{bottom:14px;right:14px;animation-delay:1.4s}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hero--centro .hero-in{text-align:center;justify-items:center}
+.hero--centro .lead{margin-inline:auto}
+.hero--centro .hero-acoes,.hero--centro .chips{justify-content:center}
+.hero--centro .hero-art{width:100%}
+.hero--editorial h1{font-size:clamp(2.3rem,7vw,4rem)}
+.hero--escuro{background:linear-gradient(160deg,var(--brand2),var(--brand) 70%);color:var(--onbrand)}
+.hero--escuro .lead{color:color-mix(in srgb,var(--onbrand) 82%,transparent)}
+.hero--escuro h1 em{color:var(--accent)}
+.hero--escuro .eyebrow{color:var(--accent);background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}
+.hero--escuro .btn-ghost{color:var(--onbrand);border-color:rgba(255,255,255,.4)}
+.hero--escuro .chip{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:var(--onbrand)}
+.hero--escuro .chip svg{color:var(--accent)}
+
+/* seções */
+.secao{padding:3.2rem 0}
+.secao--alt{background:var(--surface);border-block:1px solid var(--line)}
+.sec-cab{max-width:40rem;margin-bottom:2rem}
+.sec-cab .kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+h2{font-family:var(--font-display);font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.2;font-weight:800;margin:.5rem 0 .6rem}
+.sec-cab p{color:var(--muted)}
+.nota-ilustrativa{font-size:.85rem;color:var(--muted);margin-top:1.2rem;display:flex;gap:.5rem;align-items:flex-start}
+.nota-ilustrativa svg{width:16px;height:16px;flex:none;margin-top:.2rem;color:var(--brand)}
+
+/* ofertas */
+.grade{display:grid;gap:1rem}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s;position:relative}
+.secao--alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .tag{position:absolute;top:1rem;right:1rem;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--accent);color:var(--ink);padding:.28rem .6rem;border-radius:999px}
+.card-icone{width:46px;height:46px;border-radius:14px;background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);display:grid;place-items:center}
+.card-icone svg{width:24px;height:24px}
+.card h3{font-family:var(--font-display);font-size:1.12rem;line-height:1.3;padding-right:4.5rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.preco{display:flex;align-items:baseline;gap:.45rem;margin-top:.3rem}
+.preco strong{font-family:var(--font-display);font-size:1.5rem;color:var(--brand)}
+.preco span{color:var(--muted);font-size:.85rem}
+.card .btn{align-self:flex-start;margin-top:.6rem}
+
+/* passos */
+.passos{display:grid;gap:1rem}
+.passo{display:flex;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.secao--alt .passo{background:var(--bg)}
+.passo-num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--brand);color:var(--onbrand);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.1rem}
+.passo h3{font-family:var(--font-display);font-size:1.05rem;margin-bottom:.25rem}
+.passo p{color:var(--muted);font-size:.95rem}
+
+/* diferenciais */
+.difs{display:grid;gap:1rem}
+.dif{display:flex;gap:.9rem;align-items:flex-start}
+.dif svg{width:26px;height:26px;color:var(--brand);flex:none;margin-top:.15rem}
+.dif h3{font-size:1rem;margin-bottom:.15rem}
+.dif p{color:var(--muted);font-size:.93rem}
+
+/* avaliações */
+.avaliacoes{display:grid;gap:1rem}
+.avaliacao{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.secao--alt .avaliacao{background:var(--bg)}
+.estrelas{display:flex;gap:.15rem;color:#f5a623;margin-bottom:.6rem}
+.estrelas svg{width:17px;height:17px}
+.avaliacao p{font-size:.98rem}
+.avaliacao footer{margin-top:.8rem;font-size:.85rem;color:var(--muted)}
+.avaliacao footer strong{color:var(--ink)}
+
+/* onde fica */
+.onde{display:grid;gap:1.4rem}
+.mapa{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.mapa svg{width:100%;height:auto}
+.info-lista{display:grid;gap:1rem}
+.info-item{display:flex;gap:.9rem;align-items:flex-start}
+.info-item svg{width:24px;height:24px;color:var(--brand);flex:none;margin-top:.15rem}
+.info-item h3{font-size:1rem}
+.info-item p{color:var(--muted);font-size:.95rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:46rem}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem}
+.secao--alt .faq details{background:var(--bg)}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:.6rem;font-size:.96rem}
+
+/* cta final */
+.cta-final{background:linear-gradient(150deg,var(--brand),var(--brand2));color:var(--onbrand);border-radius:calc(var(--radius) + 12px);padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow)}
+.cta-final h2{color:var(--onbrand)}
+.cta-final p{color:color-mix(in srgb,var(--onbrand) 85%,transparent);max-width:32rem;margin:0 auto 1.4rem}
+
+/* rodapé */
+.rodape{padding:2.4rem 0 7.5rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.rodape-in{display:grid;gap:1.2rem}
+.rodape strong{color:var(--ink);font-family:var(--font-display)}
+.rodape .modelo-nota{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:1rem 1.2rem}
+.rodape .modelo-nota a{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* botões flutuantes */
+.fabs{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem}
+.fab-wa{width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);transition:transform .18s}
+.fab-wa:hover{transform:scale(1.06)}
+.fab-wa svg{width:28px;height:28px}
+.fab-chat{display:inline-flex;align-items:center;gap:.55rem;background:var(--brand);color:var(--onbrand);border:0;border-radius:999px;padding:.85rem 1.3rem;font-weight:800;font-size:.98rem;box-shadow:var(--shadow);transition:transform .18s}
+.fab-chat:hover{transform:translateY(-2px)}
+.fab-chat svg{width:22px;height:22px}
+.fab-chat .ponto{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.3);animation:pulso 2s infinite}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 3px rgba(74,222,128,.3)}50%{box-shadow:0 0 0 6px rgba(74,222,128,.12)}}
+body.chat-aberto .fabs{display:none}
+
+/* chat */
+.chat{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;width:min(384px,calc(100vw - 24px));height:min(580px,calc(100dvh - 90px));background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 60px -20px rgba(16,24,32,.45);display:none;flex-direction:column;overflow:hidden}
+.chat.aberto{display:flex;animation:sobe .28s ease}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.chat-topo{background:linear-gradient(135deg,var(--brand),var(--brand2));color:var(--onbrand);padding:1rem 1.1rem;display:flex;align-items:center;gap:.8rem}
+.chat-avatar{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.05rem;flex:none}
+.chat-topo h3{font-size:1rem;line-height:1.25}
+.chat-topo p{font-size:.78rem;opacity:.85}
+.chat-fechar{margin-left:auto;background:rgba(255,255,255,.15);border:0;color:var(--onbrand);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}
+.chat-fechar svg{width:18px;height:18px}
+.chat-msgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;background:color-mix(in srgb,var(--brand) 4%,var(--surface))}
+.msg{max-width:84%;padding:.7rem .95rem;border-radius:18px;font-size:.94rem;line-height:1.5;animation:sobe .25s ease}
+.msg--bot{background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:6px;align-self:flex-start}
+.msg--eu{background:var(--brand);color:var(--onbrand);border-bottom-right-radius:6px;align-self:flex-end}
+.msg a{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.msg--eu a{color:var(--onbrand)}
+.msg--demo{align-self:center;background:transparent;border:1px dashed var(--line);color:var(--muted);font-size:.76rem;text-align:center;border-radius:12px}
+.digitando{display:inline-flex;gap:.3rem;padding:.8rem 1rem}
+.digitando i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:dig 1.1s infinite}
+.digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes dig{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.chat-rapidas{display:flex;flex-wrap:wrap;gap:.45rem;padding:.7rem 1rem 0}
+.rapida{border:1.5px solid var(--brand);color:var(--brand);background:transparent;border-radius:999px;padding:.45rem .9rem;font-size:.85rem;font-weight:700;transition:background .18s,color .18s}
+.rapida:hover{background:var(--brand);color:var(--onbrand)}
+.chat-form{display:flex;gap:.55rem;padding:.8rem 1rem 1rem}
+.chat-form input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:.75rem 1.05rem;font-size:.95rem;font-family:inherit;background:var(--bg);color:var(--ink);min-width:0}
+.chat-form input:focus{outline:none;border-color:var(--brand)}
+.chat-enviar{width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:var(--onbrand);display:grid;place-items:center;flex:none}
+.chat-enviar svg{width:20px;height:20px}
+.chat-rodape{padding:0 1rem .9rem;font-size:.72rem;color:var(--muted);text-align:center}
+.chat-rodape a{color:var(--brand);font-weight:700}
+
+/* revelação suave */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visivel{opacity:1;transform:none}
+
+@media (min-width:720px){
+  .nav{display:flex}
+  .topo-cta{margin-left:0}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .difs{grid-template-columns:repeat(2,1fr)}
+  .avaliacoes{grid-template-columns:repeat(3,1fr)}
+  .onde{grid-template-columns:1.1fr .9fr;align-items:start}
+  .rodape{padding-bottom:3rem}
+  .rodape-in{grid-template-columns:1.2fr .8fr}
+  .hero{padding:3.6rem 0 4.2rem}
+  .secao{padding:4.2rem 0}
+}
+@media (min-width:1024px){
+  .hero-in{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}
+  .hero--centro .hero-in{grid-template-columns:1fr}
+  .hero--centro .hero-art{max-width:860px;margin-inline:auto}
+  .hero--editorial .hero-in{grid-template-columns:1fr}
+  .hero--editorial .hero-art{max-width:980px}
+  .grade{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<!-- SCHEMA-AGENTICO:INICIO (gerado por _injetar-schema-modelos.py) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LodgingBusiness",
+      "name": "Pousada Vento de Geribá",
+      "description": "Modelo de site para pousada em Búzios: quartos, diárias e reserva direta no WhatsApp, sem comissão de plataforma. Negócio fictício: modelo demonstrativo da Caravela, com preços e avaliações de exemplo.",
+      "areaServed": "Armação dos Búzios",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Armação dos Búzios",
+        "addressRegion": "RJ",
+        "addressCountry": "BR",
+        "streetAddress": "Rua das Palmeiras, 45 — Geribá, Armação dos Búzios/RJ"
+      },
+      "openingHours": "Recepção das 7h às 22h · Check-in a partir das 14h · Check-out até 12h",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Ofertas de Pousada Vento de Geribá (valores de exemplo do modelo)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "HotelRoom",
+              "name": "Suíte Jardim",
+              "description": "Quarto de casal com varanda para o jardim, ar-condicionado, frigobar e rede para o fim de tarde."
+            },
+            "price": "320.00",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/InStock",
+            "description": "diária p/ 2 pessoas"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "HotelRoom",
+              "name": "Suíte Vista Mar",
+              "description": "Varanda com vista para o mar de Geribá, cama king, chuveiro forte e café servido no quarto aos domingos."
+            },
+            "price": "480.00",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/InStock",
+            "description": "diária p/ 2 pessoas"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "HotelRoom",
+              "name": "Bangalô Família",
+              "description": "Dois ambientes para até 4 pessoas, cozinha compacta e varanda privativa com mesa para o café."
+            },
+            "price": "620.00",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/InStock",
+            "description": "diária p/ até 4 pessoas"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "HotelRoom",
+              "name": "Passeio de barco parceiro",
+              "description": "Saída da Armação com parceiro local: 12 praias em 2h30, com parada para mergulho. Reserve na recepção."
+            },
+            "price": "90.00",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/InStock",
+            "description": "por pessoa"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "HotelRoom",
+              "name": "Late check-out",
+              "description": "Aproveite a praia até o fim da tarde e saia às 18h, com banho e troca de roupa garantidos."
+            },
+            "price": "120.00",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/InStock",
+            "description": "por quarto"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que reservar direto sai mais barato?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As plataformas de reserva cobram de 15% a 18% sobre a diária. Reservando aqui pelo WhatsApp, esse valor não existe — e a gente usa a economia para cuidar melhor da sua estadia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como confirmo a reserva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você chama no WhatsApp, a gente confirma a vaga e você garante com 30% de sinal no Pix. O restante é pago na chegada, no cartão ou Pix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso cancelar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cancelamento gratuito até 7 dias antes do check-in, com devolução integral do sinal. Dentro desse prazo, o sinal vira crédito para outra data em até 6 meses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aceitam pet e criança?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crianças são bem-vindas e menores de 5 anos não pagam. Aceitamos pet de pequeno porte no Bangalô Família, com taxa única de limpeza de R$ 60."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- SCHEMA-AGENTICO:FIM -->
+</head>
+<body>
+<div class="demo-strip"><div class="wrap"><strong>Modelo demonstrativo Caravela</strong> · negócio fictício criado para você ver como o seu site pode ficar. <a href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener">Quero um site assim</a></div></div>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="#topo"><span class="logo-marca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21C12 15 11.5 10 9.5 6M9.5 6C7 4 4 4 2.5 6M9.5 6C9 3.5 10.5 1.8 13 2M9.5 6C12 3.8 15 3.5 17 5M9.5 6C12.5 5.5 15.5 7 16.5 9.5"/></svg></span><span>Pousada Vento de Geribá<small>Geribá · Búzios</small></span></a>
+    <nav class="nav" aria-label="Navegação do modelo">
+      <a href="#ofertas">Quartos</a><a href="#como-funciona">Como funciona</a><a href="#avaliacoes">Avaliações</a><a href="#onde-fica">Onde fica</a>
+    </nav>
+    <a class="btn btn-wa btn-sm topo-cta" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero ">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5C12 21.5 5 15.6 5 9.8C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.8C19 15.6 12 21.5 12 21.5Z"/><circle cx="12" cy="10" r="2.8"/></svg>Praia de Geribá · 2 min da areia</span>
+        <h1>Acorde a 2 minutos da areia de Geribá — e reserve <em>direto</em>, sem taxa de plataforma.</h1>
+        <p class="lead">Quartos arejados, café da manhã com bolo saindo do forno e o mar logo ali. Reserve aqui pelo WhatsApp: o mesmo quarto, sem os 15% que as plataformas cobram no caminho.</p>
+        <div class="hero-acoes">
+          <a class="btn btn-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#ofertas">Ver quartos e diárias<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13.5 6L19.5 12L13.5 18"/></svg></a>
+        </div>
+        <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg>4,9 · avaliação de exemplo</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V8M3 13H21V18M3 16H21M6.5 13V11C6.5 9.9 7.4 9 8.5 9H11C12.1 9 13 9.9 13 11V13"/></svg>Café da manhã incluso</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Reserva direta sem taxa</span></div>
+      </div>
+      <div class="hero-art reveal"><svg viewBox="0 0 800 560" role="img" aria-label="Ilustração da pousada entre palmeiras em Geribá">
+  <rect width="800" height="560" fill="#dff3f0"/><circle cx="150" cy="120" r="58" fill="#f4c95d"/>
+  <path d="M0 400 C180 375 360 410 540 392 C650 382 740 400 800 392 L800 560 L0 560Z" fill="#f3e3bd"/>
+  <g><rect x="270" y="250" width="260" height="160" rx="10" fill="#fffaf0"/>
+  <path d="M240 255 L400 165 L560 255Z" fill="#0e7c74"/>
+  <rect x="375" y="320" width="50" height="90" rx="8" fill="#0e7c74"/>
+  <rect x="300" y="290" width="44" height="40" rx="6" fill="#f4c95d"/><rect x="456" y="290" width="44" height="40" rx="6" fill="#f4c95d"/>
+  <rect x="300" y="350" width="44" height="30" rx="6" fill="#dff3f0"/><rect x="456" y="350" width="44" height="30" rx="6" fill="#dff3f0"/></g>
+  <g stroke="#2e8b6e" stroke-width="9" fill="none" stroke-linecap="round">
+  <path d="M170 410 C165 340 160 300 140 260"/><path d="M140 260 C110 235 80 235 60 255M140 260 C135 230 150 210 175 205M140 260 C165 240 195 240 210 258"/>
+  <path d="M640 410 C645 345 650 305 670 268"/><path d="M670 268 C645 242 615 240 595 258M670 268 C665 238 680 218 705 213M670 268 C695 250 722 252 735 268"/></g>
+  <path d="M0 470 C160 450 320 480 480 462 C610 448 720 470 800 460 L800 560 L0 560Z" fill="#7fd1c8" opacity=".85"/>
+</svg><div class="flutua flutua-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19V21.5M2.5 12H5M19 12H21.5M5 5L6.8 6.8M17.2 17.2L19 19M19 5L17.2 6.8M6.8 17.2L5 19"/></svg><span>Pôr do sol no deck<small>todos os dias, às 18h</small></span></div><div class="flutua flutua-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg><span>Reserva confirmada<small>direto com a pousada</small></span></div></div>
+    </div>
+  </section>
+
+  <section class="secao secao--alt" id="ofertas">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Quartos e diárias</span><h2>Escolha seu canto em Geribá</h2><p>Diárias com café da manhã, roupa de cama de algodão e check-in a partir das 14h. Reserve direto e economize a taxa da plataforma.</p></div>
+      <div class="grade">
+        <article class="card reveal">
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21C12 15 11.5 10 9.5 6M9.5 6C7 4 4 4 2.5 6M9.5 6C9 3.5 10.5 1.8 13 2M9.5 6C12 3.8 15 3.5 17 5M9.5 6C12.5 5.5 15.5 7 16.5 9.5"/></svg></div>
+          <h3>Suíte Jardim</h3>
+          <p>Quarto de casal com varanda para o jardim, ar-condicionado, frigobar e rede para o fim de tarde.</p>
+          <div class="preco"><strong>R$ 320</strong><span>diária p/ 2 pessoas</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar esta suíte</a>
+        </article>
+        <article class="card reveal"><span class="tag">Mais procurada</span>
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9C5 6.5 8 6.5 11 9C14 11.5 17 11.5 20 9M2 15C5 12.5 8 12.5 11 15C14 17.5 17 17.5 20 15"/></svg></div>
+          <h3>Suíte Vista Mar</h3>
+          <p>Varanda com vista para o mar de Geribá, cama king, chuveiro forte e café servido no quarto aos domingos.</p>
+          <div class="preco"><strong>R$ 480</strong><span>diária p/ 2 pessoas</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar esta suíte</a>
+        </article>
+        <article class="card reveal">
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11L12 3.5L20.5 11M5.5 9.5V20.5H18.5V9.5"/></svg></div>
+          <h3>Bangalô Família</h3>
+          <p>Dois ambientes para até 4 pessoas, cozinha compacta e varanda privativa com mesa para o café.</p>
+          <div class="preco"><strong>R$ 620</strong><span>diária p/ até 4 pessoas</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar o bangalô</a>
+        </article>
+        <article class="card reveal">
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19V21.5M2.5 12H5M19 12H21.5M5 5L6.8 6.8M17.2 17.2L19 19M19 5L17.2 6.8M6.8 17.2L5 19"/></svg></div>
+          <h3>Café da manhã da casa</h3>
+          <p>Bolo do dia, tapioca feita na hora, frutas da estação e café coado — incluso em todas as diárias.</p>
+          <div class="preco"><strong>Incluso</strong><span>das 7h30 às 10h30</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar no WhatsApp</a>
+        </article>
+        <article class="card reveal">
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16H20L18.5 20H6L4 16ZM12 16V4M12 4L18 13H12M12 7L7.5 13H12"/></svg></div>
+          <h3>Passeio de barco parceiro</h3>
+          <p>Saída da Armação com parceiro local: 12 praias em 2h30, com parada para mergulho. Reserve na recepção.</p>
+          <div class="preco"><strong>R$ 90</strong><span>por pessoa</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Quero reservar</a>
+        </article>
+        <article class="card reveal">
+          <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7V12L15.5 14"/></svg></div>
+          <h3>Late check-out</h3>
+          <p>Aproveite a praia até o fim da tarde e saia às 18h, com banho e troca de roupa garantidos.</p>
+          <div class="preco"><strong>R$ 120</strong><span>por quarto</span></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar no WhatsApp</a>
+        </article>
+      </div>
+      <p class="nota-ilustrativa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11V16M12 7.8V8"/></svg><span>Valores de exemplo neste modelo. No seu site, entram os seus preços reais — e o cliente pede direto no seu WhatsApp, sem comissão.</span></p>
+    </div>
+  </section>
+
+  <section class="secao" id="como-funciona">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Simples assim</span><h2>Reserve direto em 3 passos</h2><p>Sem cadastro em plataforma, sem taxa escondida: você fala com quem vai te receber.</p></div>
+      <div class="passos">
+        <div class="passo reveal"><span class="passo-num">1</span><div><h3>Escolha o quarto</h3><p>Veja fotos, diárias e o que está incluso — tudo aqui, sem letra miúda.</p></div></div>
+        <div class="passo reveal"><span class="passo-num">2</span><div><h3>Chame no WhatsApp</h3><p>Diga as datas e quantas pessoas. A gente confirma a vaga na hora.</p></div></div>
+        <div class="passo reveal"><span class="passo-num">3</span><div><h3>Receba a confirmação</h3><p>Reserva garantida com 30% de sinal no Pix. O restante, só na chegada.</p></div></div>
+      </div>
+      <div class="difs" style="margin-top:2.2rem">
+        <div class="dif reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5C12 21.5 5 15.6 5 9.8C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.8C19 15.6 12 21.5 12 21.5Z"/><circle cx="12" cy="10" r="2.8"/></svg><div><h3>2 minutos da areia</h3><p>Geribá é a praia mais larga de Búzios: areia fina, mar calmo de manhã e pôr do sol no canto esquerdo.</p></div></div>
+        <div class="dif reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19V21.5M2.5 12H5M19 12H21.5M5 5L6.8 6.8M17.2 17.2L19 19M19 5L17.2 6.8M6.8 17.2L5 19"/></svg><div><h3>Café que vira programa</h3><p>Bolo saindo do forno às 8h, tapioca na hora e frutas do quintal. Hóspede volta pelo café.</p></div></div>
+        <div class="dif reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg><div><h3>Sem taxa de plataforma</h3><p>Reservando direto, você não paga os 15% a 18% que os sites de reserva cobram — e a gente pode caprichar no seu quarto.</p></div></div>
+        <div class="dif reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20C3.6 16.8 6 15 9 15C12 15 14.4 16.8 15 20M16 5.4C17.7 6.1 19 7.8 19 9.8M17.6 15.4C19.6 16.2 20.8 17.8 21.2 20"/></svg><div><h3>Recepção de verdade</h3><p>Quem te atende no WhatsApp é quem te recebe na porta, com dica de praia boa para o dia.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--alt" id="avaliacoes">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Quem já veio</span><h2>Quem dormiu aqui, conta</h2><p>Avaliações de exemplo: é assim que as opiniões reais dos seus clientes apareceriam no seu site.</p></div>
+      <div class="avaliacoes">
+        <article class="avaliacao reveal"><div class="estrelas" aria-label="Avaliação de exemplo: 5 de 5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg></div><p>“Reservamos direto pelo site e economizamos quase R$ 200 em relação à plataforma. O café da manhã é um acontecimento.”</p><footer><strong>Juliana e Pedro</strong> · Campinas · exemplo</footer></article>
+        <article class="avaliacao reveal"><div class="estrelas" aria-label="Avaliação de exemplo: 5 de 5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg></div><p>“Quarto silencioso, chuveiro ótimo e a praia a dois minutos. A equipe indicou um passeio de barco que foi o ponto alto da viagem.”</p><footer><strong>Família Nogueira</strong> · Rio de Janeiro · exemplo</footer></article>
+        <article class="avaliacao reveal"><div class="estrelas" aria-label="Avaliação de exemplo: 5 de 5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg></div><p>“Trabalhei dois dias da varanda com Wi-Fi rápido e depois caí no mar. Volto no Carnaval.”</p><footer><strong>Thiago M.</strong> · São Paulo · exemplo</footer></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="onde-fica">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Onde fica</span><h2>Em Geribá, pertinho da areia</h2><p>Rua tranquila a 150 metros da praia, com estacionamento próprio e mercadinho na esquina.</p></div>
+      <div class="onde">
+        <div class="mapa reveal"><svg viewBox="0 0 640 420" role="img" aria-label="Mapa ilustrativo da localização">
+  <rect width="640" height="420" fill="#eef3ec"/>
+  <path d="M0 300 C120 260 220 330 340 300 C460 270 560 330 640 300 L640 420 L0 420Z" fill="#f4c95d" opacity=".55"/>
+  <path d="M0 330 C140 300 260 360 400 330 C500 310 580 350 640 335 L640 420 L0 420Z" fill="#0e7c74" opacity=".35"/>
+  <g stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity=".9">
+    <path d="M40 90 H600"/><path d="M40 190 H600"/><path d="M150 30 V300"/><path d="M330 30 V320"/><path d="M500 30 V290"/>
+    <path d="M40 90 C200 150 420 120 600 190"/>
+  </g>
+  <g fill="#dfe8d8"><rect x="60" y="110" width="70" height="60" rx="8"/><rect x="360" y="110" width="110" height="60" rx="8"/><rect x="170" y="210" width="130" height="60" rx="8"/><rect x="520" y="40" width="70" height="40" rx="8"/></g>
+  <g transform="translate(330 185)"><path d="M0 26 C-16 8 -22 -4 -22 -14 A22 22 0 1 1 22 -14 C22 -4 16 8 0 26Z" fill="#0e7c74"/><circle cy="-14" r="8.5" fill="#fff"/></g>
+  <g font-family="inherit"><rect x="238" y="222" width="184" height="34" rx="17" fill="#111" opacity=".85"/><text x="330" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Geribá · Búzios</text></g>
+</svg></div>
+        <div class="info-lista">
+          <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5C12 21.5 5 15.6 5 9.8C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.8C19 15.6 12 21.5 12 21.5Z"/><circle cx="12" cy="10" r="2.8"/></svg><div><h3>Endereço</h3><p>Rua das Palmeiras, 45 — Geribá, Armação dos Búzios/RJ (endereço de exemplo)</p></div></div>
+          <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7V12L15.5 14"/></svg><div><h3>Horários</h3><p>Recepção das 7h às 22h · Check-in a partir das 14h · Check-out até 12h</p></div></div>
+          <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5C21 16.2 17 20 12 20C10.6 20 9.2 19.7 8 19.1L3 20L4 15.3C3.3 14.1 3 12.8 3 11.5C3 6.8 7 3 12 3C17 3 21 6.8 21 11.5Z"/><path d="M8.5 10.5H15.5M8.5 13.5H12.5"/></svg><div><h3>Atendimento rápido</h3><p>Chat aqui na página 24 horas para vagas, diárias e dúvidas da estadia. No site real, a atendente de IA consulta a disponibilidade verdadeira da pousada.</p></div></div>
+          <a class="btn btn-brand reveal" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--alt" id="perguntas">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Perguntas frequentes</span><h2>Antes de chamar, tire a dúvida</h2></div>
+      <div class="faq">
+        <details><summary>Por que reservar direto sai mais barato?</summary><p>As plataformas de reserva cobram de 15% a 18% sobre a diária. Reservando aqui pelo WhatsApp, esse valor não existe — e a gente usa a economia para cuidar melhor da sua estadia.</p></details>
+        <details><summary>Como confirmo a reserva?</summary><p>Você chama no WhatsApp, a gente confirma a vaga e você garante com 30% de sinal no Pix. O restante é pago na chegada, no cartão ou Pix.</p></details>
+        <details><summary>Posso cancelar?</summary><p>Cancelamento gratuito até 7 dias antes do check-in, com devolução integral do sinal. Dentro desse prazo, o sinal vira crédito para outra data em até 6 meses.</p></details>
+        <details><summary>Aceitam pet e criança?</summary><p>Crianças são bem-vindas e menores de 5 anos não pagam. Aceitamos pet de pequeno porte no Bangalô Família, com taxa única de limpeza de R$ 60.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap">
+      <div class="cta-final reveal">
+        <h2>Sua rede em Geribá está te esperando.</h2>
+        <p>Chame no WhatsApp, confirme suas datas e reserve direto — sem taxa de plataforma.</p>
+        <a class="btn btn-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Reservar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <div>
+      <strong>Pousada Vento de Geribá</strong>
+      <p>Rua das Palmeiras, 45 — Geribá, Armação dos Búzios/RJ (endereço de exemplo)<br>Recepção das 7h às 22h · Check-in a partir das 14h · Check-out até 12h</p>
+    </div>
+    <div class="modelo-nota">
+      <p><strong>Modelo demonstrativo Caravela.</strong> Pousada Vento de Geribá é um negócio fictício: nome, preços e avaliações são exemplos de como o seu site pode ficar. No site real, o chat de IA atende de verdade, 24 horas, com as informações do seu negócio.</p>
+      <p style="margin-top:.6rem"><a href="../pagina-sites-campeã.html">Voltar para a página de sites da Caravela</a> · <a href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener">Quero um site assim para o meu negócio</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="fabs">
+  <a class="fab-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg></a>
+  <button class="fab-chat" id="abrirChat" type="button" aria-haspopup="dialog"><span class="ponto" aria-hidden="true"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5C21 16.2 17 20 12 20C10.6 20 9.2 19.7 8 19.1L3 20L4 15.3C3.3 14.1 3 12.8 3 11.5C3 6.8 7 3 12 3C17 3 21 6.8 21 11.5Z"/><path d="M8.5 10.5H15.5M8.5 13.5H12.5"/></svg>Pergunte aqui</button>
+</div>
+
+<section class="chat" id="chatPainel" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="chatTitulo">
+  <div class="chat-topo">
+    <span class="chat-avatar" aria-hidden="true">BG</span>
+    <div><h3 id="chatTitulo">Atendimento Vento de Geribá</h3><p>Atendimento automático · responde na hora</p></div>
+    <button class="chat-fechar" id="fecharChat" type="button" aria-label="Fechar o chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
+  </div>
+  <div class="chat-msgs" id="chatMsgs" aria-live="polite"></div>
+  <div class="chat-rapidas" id="chatRapidas"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" type="text" autocomplete="off" placeholder="Escreva sua pergunta…" aria-label="Escreva sua pergunta">
+    <button class="chat-enviar" type="submit" aria-label="Enviar pergunta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10.5 13.5M21 3L14 21L10.5 13.5L3 10L21 3Z"/></svg></button>
+  </form>
+  <p class="chat-rodape">Demonstração Caravela · no site real, a IA atende com os dados do seu negócio. <a href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener">Quero um site assim</a></p>
+</section>
+
+<script>
+const CHAT = {"saudacao": "Olá! Sou o atendimento automático da <strong>Pousada Vento de Geribá</strong>. Posso te mostrar quartos e diárias, falar do café da manhã e ajudar a reservar direto, sem taxa de plataforma. Para quais datas você procura?", "rapidas": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"], "fallback": "Boa pergunta! Nesta demonstração eu respondo o principal: quartos, diárias, café da manhã, check-in e como chegar. Para o resto, chama a gente no <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> que a recepção responde rapidinho.", "intents": [{"k": ["quarto", "suite", "diaria", "preco", "quanto custa", "valor"], "r": "Nossas diárias de exemplo: <strong>Suíte Jardim</strong> R$ 320 · <strong>Suíte Vista Mar</strong> R$ 480 · <strong>Bangalô Família</strong> (até 4 pessoas) R$ 620 — todas com café da manhã incluso. Reservando direto aqui, você não paga a taxa das plataformas. Para quais datas?", "q": ["Tem vaga no feriado?", "Café da manhã incluso?", "Reservar no WhatsApp"]}, {"k": ["vaga", "disponibilidade", "feriado", "disponivel", "data"], "r": "Para eu confirmar a vaga certinha, me chama no <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> com as datas e o número de pessoas — a recepção confirma na hora. Em feriados, a Vista Mar costuma esgotar primeiro.", "q": ["Ver quartos e diárias", "Café da manhã incluso?"]}, {"k": ["cafe", "manha", "incluido", "incluso"], "r": "O café da manhã está <strong>incluso em todas as diárias</strong>, das 7h30 às 10h30: bolo do dia, tapioca feita na hora, frutas e café coado. Aos domingos, servimos no quarto da Vista Mar.", "q": ["Ver quartos e diárias", "Tem vaga no feriado?"]}, {"k": ["check", "entrada", "saida", "chegar cedo"], "r": "O check-in é a partir das <strong>14h</strong> e o check-out até <strong>12h</strong>. Chegou antes? Guardamos suas malas e você já pode curtir a praia. O late check-out até 18h sai por R$ 120 (exemplo).", "q": ["Ver quartos e diárias", "Como chego?"]}, {"k": ["onde", "endereco", "chegar", "praia", "distancia", "localizacao"], "r": "Estamos na <strong>Rua das Palmeiras, 45 — Geribá</strong>, a 150 metros da areia (2 minutos a pé). Do centro de Búzios são 10 minutos de carro. Temos estacionamento próprio. Quer que eu reserve suas datas?", "q": ["Ver quartos e diárias", "Tem vaga no feriado?"]}, {"k": ["pet", "cachorro", "crianca", "bebe", "familia"], "r": "Crianças são bem-vindas e menores de 5 anos não pagam. Pet de pequeno porte é aceito no Bangalô Família, com taxa única de limpeza de R$ 60 (exemplo). O bangalô acomoda até 4 pessoas.", "q": ["Ver quartos e diárias", "Tem vaga no feriado?"]}, {"k": ["cancelar", "cancelamento", "sinal", "reserva como"], "r": "A reserva é garantida com 30% de sinal no Pix. Cancelamento gratuito até 7 dias antes do check-in; depois disso, o sinal vira crédito para outra data em até 6 meses. Tudo confirmado por escrito no WhatsApp.", "q": ["Ver quartos e diárias", "Reservar no WhatsApp"]}, {"k": ["estacionamento", "carro", "wifi", "internet", "trabalhar"], "r": "Temos estacionamento próprio gratuito e Wi-Fi rápido em todos os quartos — muita gente trabalha da varanda de manhã e cai no mar à tarde. Precisa de mais alguma coisa para decidir?", "q": ["Ver quartos e diárias", "Tem vaga no feriado?"]}, {"k": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "hey"], "r": "Olá! Que bom te ver por aqui. Posso te ajudar com preços, horários, localização e reservas. O que você procura?", "q": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"]}, {"k": ["whatsapp", "humano", "atendente", "pessoa", "falar com alguem", "telefone", "ligar"], "r": "Claro! Você pode falar direto no WhatsApp: <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20pousada%20%28Pousada%20Vento%20de%20Gerib%C3%A1%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">chamar agora</a>. Se preferir, continuo te ajudando por aqui.", "q": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"]}, {"k": ["obrigado", "obrigada", "valeu", "brigado"], "r": "Por nada! Se precisar de mais alguma coisa — preço, horário, reserva — é só perguntar. Te espero em Búzios!", "q": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"]}, {"k": ["tchau", "ate mais", "fui"], "r": "Até logo! Quando quiser, estou por aqui 24 horas. Bom passeio por Búzios!", "q": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"]}, {"k": ["pix", "cartao", "pagamento", "paga como", "aceita pix", "aceita cartao", "formas de pagamento"], "r": "Aceitamos Pix, cartão de crédito e débito. No Pix, a confirmação é na hora. Quer que eu te passe mais alguma informação?", "q": ["Ver quartos e diárias", "Tem vaga no feriado?", "Café da manhã incluso?", "Como chego?"]}]};
+function normalizar(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\s]/g," ");}
+function responderChat(texto){
+  const t = " " + normalizar(texto) + " ";
+  let melhor = null, melhorPontos = 0;
+  for(const intent of CHAT.intents){
+    let pontos = 0;
+    for(const k of intent.k){ const nk = normalizar(k); if(t.includes(" " + nk)) pontos += 10 + nk.length; }
+    if(pontos > melhorPontos){ melhorPontos = pontos; melhor = intent; }
+  }
+  if(melhor) return {texto: melhor.r, rapidas: melhor.q || CHAT.rapidas};
+  return {texto: CHAT.fallback, rapidas: CHAT.rapidas};
+}
+if (typeof document !== "undefined") {
+  document.addEventListener("DOMContentLoaded", function(){
+    // revelação suave
+    const io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("visivel"); io.unobserve(e.target);} }); }, {threshold:.12});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+    // chat
+    const painel = document.getElementById("chatPainel");
+    const msgs = document.getElementById("chatMsgs");
+    const rapidasBox = document.getElementById("chatRapidas");
+    const form = document.getElementById("chatForm");
+    const input = document.getElementById("chatInput");
+    let abriu = false;
+    function rolar(){ msgs.scrollTop = msgs.scrollHeight; }
+    function bolha(texto, tipo){
+      const d = document.createElement("div");
+      d.className = "msg msg--" + tipo;
+      d.innerHTML = texto;
+      msgs.appendChild(d); rolar(); return d;
+    }
+    function mostrarRapidas(lista){
+      rapidasBox.innerHTML = "";
+      (lista || []).forEach(function(q){
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "rapida"; b.textContent = q;
+        b.addEventListener("click", function(){ enviar(q); });
+        rapidasBox.appendChild(b);
+      });
+    }
+    function responder(textoUsuario){
+      const dig = bolha('<span class="digitando"><i></i><i></i><i></i></span>', "bot");
+      const espera = 650 + Math.min(textoUsuario.length * 12, 650);
+      setTimeout(function(){
+        const r = responderChat(textoUsuario);
+        dig.innerHTML = r.texto;
+        mostrarRapidas(r.rapidas);
+        rolar();
+      }, espera);
+    }
+    function enviar(texto){
+      const limpo = (texto || "").trim();
+      if(!limpo) return;
+      bolha(limpo.replace(/</g,"&lt;"), "eu");
+      rapidasBox.innerHTML = "";
+      responder(limpo);
+    }
+    function abrirChat(){
+      painel.classList.add("aberto");
+      document.body.classList.add("chat-aberto");
+      painel.setAttribute("aria-hidden","false");
+      if(!abriu){
+        abriu = true;
+        bolha("Isto é uma <strong>demonstração</strong> do atendimento automático. No site real, a atendente de IA responde de verdade, 24 horas, com as informações do seu negócio.", "demo");
+        const dig = bolha('<span class="digitando"><i></i><i></i><i></i></span>', "bot");
+        setTimeout(function(){ dig.innerHTML = CHAT.saudacao; mostrarRapidas(CHAT.rapidas); rolar(); }, 800);
+      }
+      setTimeout(function(){ input.focus(); }, 320);
+    }
+    function fecharChat(){
+      painel.classList.remove("aberto");
+      document.body.classList.remove("chat-aberto");
+      painel.setAttribute("aria-hidden","true");
+    }
+    document.getElementById("abrirChat").addEventListener("click", abrirChat);
+    document.getElementById("fecharChat").addEventListener("click", fecharChat);
+    document.querySelectorAll("[data-abrir-chat]").forEach(function(el){ el.addEventListener("click", function(ev){ ev.preventDefault(); abrirChat(); }); });
+    document.addEventListener("keydown", function(ev){ if(ev.key === "Escape") fecharChat(); });
+    form.addEventListener("submit", function(ev){ ev.preventDefault(); const v = input.value; input.value = ""; enviar(v); });
+  });
+}
+</script>
+</body>
+</html>

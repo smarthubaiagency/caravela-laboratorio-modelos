@@ -1,0 +1,18 @@
+# Laboratório Caravela — Modelos de sites para empresas locais de Búzios
+
+> Modelos demonstrativos de sites para negócios locais de Armação dos Búzios (RJ), criados pela Caravela, agência de IA para negócios locais. Todos os negócios dos modelos são fictícios; nomes, preços e avaliações são exemplos. Este site existe para testar se agentes de IA conseguem encontrar, entender e fechar pedidos em sites de pequenos negócios.
+
+## Modelos por segmento
+
+- [Pousadas e hospedagem](modelos/pousadas-e-hospedagem.html): pousada em Geribá com quartos, diárias, café da manhã e reserva direta.
+- [Restaurantes e alimentação](modelos/restaurantes-e-alimentacao.html): restaurante na Orla Bardot com cardápio, preços e reserva de mesa.
+- [Passeios e turismo](modelos/passeios-e-turismo.html): passeios de barco com roteiros, horários e reserva.
+- [Comércio e lojas](modelos/comercio-e-lojas.html): loja na Rua das Pedras com catálogo e preços.
+- [Clínicas e dentistas](modelos/clinicas-e-dentistas.html): clínica odontológica com tratamentos e agendamento.
+- [Beleza e estética](modelos/beleza-e-estetica.html): salão de beleza com serviços, preços e agenda.
+- [Prestadores de serviço](modelos/prestadores-de-servico.html): serviços de manutenção com orçamento e urgência.
+- [Profissionais liberais](modelos/profissionais-liberais.html): advocacia com consulta inicial e atendimento online.
+
+## Sobre a Caravela
+
+A Caravela implanta IA em pequenos e médios negócios de Armação dos Búzios e região: sites otimizados com IA, cartão de visita inteligente, agentes de atendimento no WhatsApp e gestão do Perfil da Empresa no Google. Os sites são rápidos, mobile-first, com dados estruturados (schema.org) e informações completas para serem encontrados por pessoas e por agentes de IA.
