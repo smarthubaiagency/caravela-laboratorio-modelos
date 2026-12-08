@@ -244,6 +244,79 @@ body.chat-aberto .fabs{display:none}
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
+/* comodidades por oferta */
+.comodidades{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.35rem}
+.comodidade{display:inline-flex;align-items:center;gap:.3rem;font-size:.74rem;font-weight:600;background:color-mix(in srgb,var(--brand) 8%,transparent);border:1px solid color-mix(in srgb,var(--brand) 22%,transparent);color:var(--ink);border-radius:999px;padding:.26rem .6rem}
+.comodidade svg{width:12px;height:12px;color:var(--brand)}
+.preco-nota{font-size:.78rem;color:var(--muted)}
+
+/* reserva demonstrativa */
+.reserva{background:var(--surface);border:1px solid var(--line);border-radius:calc(var(--radius) + 8px);padding:1.4rem;box-shadow:var(--shadow-sm)}
+.secao--alt .reserva{background:var(--bg)}
+.reserva-grade{display:grid;gap:1.1rem}
+.campo{display:flex;flex-direction:column;gap:.35rem}
+.campo label{font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.campo select,.campo input[type="date"],.campo input[type="number"],.campo input[type="text"]{border:1.5px solid var(--line);border-radius:12px;padding:.7rem .85rem;font-size:.98rem;font-family:inherit;background:var(--bg);color:var(--ink);width:100%}
+.secao--alt .campo select,.secao--alt .campo input{background:var(--surface)}
+.campo select:focus,.campo input:focus{outline:none;border-color:var(--brand)}
+.campo-check{display:flex;align-items:center;gap:.55rem;font-size:.93rem;font-weight:600}
+.campo-check input{width:20px;height:20px;accent-color:var(--brand)}
+.reserva-campos{display:grid;gap:.9rem}
+.disp-titulo{font-size:.82rem;font-weight:700;margin-bottom:.45rem}
+.disp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem}
+.disp-dia{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:.5rem .3rem;display:flex;flex-direction:column;align-items:center;gap:.1rem;font-size:.78rem}
+.secao--alt .disp-dia{background:var(--surface)}
+.disp-dia strong{font-size:.8rem}
+.disp-dia small{font-size:.68rem;color:var(--muted)}
+.disp-dia:disabled{opacity:.45;cursor:not-allowed}
+.disp--livre{border-color:color-mix(in srgb,var(--brand) 45%,transparent)}
+.disp--poucas{border-color:#e8a13a}
+.disp--esgotado,.disp--fechado{background:color-mix(in srgb,var(--muted) 10%,transparent)}
+.disp--neutro{border-style:dashed}
+.resumo{background:color-mix(in srgb,var(--brand) 5%,transparent);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.resumo-linhas{list-style:none;display:grid;gap:.3rem;font-size:.95rem}
+.resumo-total{margin-top:.6rem;font-size:1.02rem}
+.resumo-total span{color:var(--muted);font-size:.85rem}
+.resumo-aviso{margin-top:.55rem;font-size:.9rem;color:#b3541e;font-weight:600}
+.resumo-alt{margin-top:.45rem;font-size:.92rem}
+.resumo-politica{margin-top:.55rem;font-size:.88rem;color:var(--muted)}
+.resumo-nota{margin-top:.5rem;font-size:.8rem;color:var(--muted)}
+.reserva-msg{width:100%;border:1.5px dashed var(--line);border-radius:12px;padding:.8rem .9rem;font-family:inherit;font-size:.9rem;background:var(--bg);color:var(--ink);resize:vertical;min-height:84px}
+.secao--alt .reserva-msg{background:var(--surface)}
+.reserva-acoes{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:.9rem}
+.btn--inativo{opacity:.55;pointer-events:none}
+.reserva-demo-nota{font-size:.8rem;color:var(--muted);margin-top:.7rem;display:flex;gap:.45rem;align-items:flex-start}
+.reserva-demo-nota svg{width:15px;height:15px;flex:none;margin-top:.15rem;color:var(--brand)}
+
+/* políticas */
+.politicas{display:grid;gap:1rem}
+.politica{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.secao--alt .politica{background:var(--bg)}
+.politica h3{font-size:1rem;margin-bottom:.35rem;display:flex;gap:.5rem;align-items:center}
+.politica h3 svg{width:19px;height:19px;color:var(--brand)}
+.politica p{color:var(--muted);font-size:.94rem}
+
+/* cta caravela */
+.caravela-cta{border:1.5px dashed color-mix(in srgb,var(--brand) 45%,transparent);border-radius:calc(var(--radius) + 8px);padding:1.6rem;text-align:center;background:color-mix(in srgb,var(--brand) 5%,transparent)}
+.caravela-cta h2{font-size:1.35rem;margin-bottom:.5rem}
+.caravela-cta p{color:var(--muted);max-width:34rem;margin:0 auto 1.1rem;font-size:.96rem}
+
+/* ação dentro do chat */
+.msg-acao{display:block;margin-top:.7rem;background:var(--wa);color:#fff;border:0;border-radius:999px;padding:.6rem 1.05rem;font-weight:800;font-size:.9rem;width:100%}
+.msg-acao:hover{background:var(--wa-dark)}
+.msg .resumo-linhas{margin:.3rem 0}
+.msg .resumo-total{margin-top:.4rem}
+
+@media (min-width:720px){
+  .reserva-campos{grid-template-columns:repeat(2,1fr)}
+  .disp-grid{grid-template-columns:repeat(7,1fr)}
+  .politicas{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1024px){
+  .reserva-grade{grid-template-columns:1fr 1fr;align-items:start}
+  .politicas{grid-template-columns:repeat(3,1fr)}
+}
+
 </style>
 <!-- SCHEMA-AGENTICO:INICIO (gerado por _injetar-schema-modelos.py) -->
 <script type="application/ld+json">
@@ -263,6 +336,29 @@ body.chat-aberto .fabs{display:none}
         "streetAddress": "Av. José Bento Ribeiro Dantas, 1.200 — Armação, Armação dos Búzios/RJ"
       },
       "openingHours": "Segunda a sexta, das 9h às 18h · Consultas com hora marcada",
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "1 hora de análise",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Valor abatido dos honorários",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Por vídeo, 1 hora",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Análise de documentos à distância",
+          "value": true
+        }
+      ],
+      "telephone": "+55 22 90000-0000",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Ofertas de Helena Prado Advocacia (valores de exemplo do modelo)",
@@ -272,11 +368,30 @@ body.chat-aberto .fabs{display:none}
             "itemOffered": {
               "@type": "Service",
               "name": "Consulta inicial (1h)",
-              "description": "Uma hora para analisar seu caso, documentos e caminhos possíveis. Presencial em Búzios ou por vídeo."
+              "description": "Uma hora para analisar seu caso, documentos e caminhos possíveis. Presencial em Búzios ou por vídeo.",
+              "amenityFeature": [
+                {
+                  "@type": "LocationFeatureSpecification",
+                  "name": "1 hora de análise",
+                  "value": true
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  "name": "Valor abatido dos honorários",
+                  "value": true
+                }
+              ]
             },
             "price": "250.00",
             "priceCurrency": "BRL",
             "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "250.00",
+              "priceCurrency": "BRL",
+              "valueAddedTaxIncluded": true,
+              "unitText": "abatido nos honorários"
+            },
             "description": "abatido nos honorários"
           },
           {
@@ -284,11 +399,30 @@ body.chat-aberto .fabs{display:none}
             "itemOffered": {
               "@type": "Service",
               "name": "Consulta online",
-              "description": "Para quem mora fora ou comprou imóvel em Búzios à distância: análise de documentos por vídeo, com o mesmo rigor."
+              "description": "Para quem mora fora ou comprou imóvel em Búzios à distância: análise de documentos por vídeo, com o mesmo rigor.",
+              "amenityFeature": [
+                {
+                  "@type": "LocationFeatureSpecification",
+                  "name": "Por vídeo, 1 hora",
+                  "value": true
+                },
+                {
+                  "@type": "LocationFeatureSpecification",
+                  "name": "Análise de documentos à distância",
+                  "value": true
+                }
+              ]
             },
             "price": "250.00",
             "priceCurrency": "BRL",
             "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "250.00",
+              "priceCurrency": "BRL",
+              "valueAddedTaxIncluded": true,
+              "unitText": "por vídeo · 1h"
+            },
             "description": "por vídeo · 1h"
           }
         ]
@@ -328,6 +462,14 @@ body.chat-aberto .fabs{display:none}
             "@type": "Answer",
             "text": "Depende: inventário em cartório, com todos de acordo, pode levar de 2 a 4 meses. Judicial, com divergências, leva mais. Na consulta, eu estimo o prazo do seu caso com base nos documentos."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso remarcar a consulta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode, grátis até 24h antes pelo WhatsApp. Se não comparecer sem avisar, o valor da consulta é retido, porque o horário fica bloqueado para você."
+          }
         }
       ]
     }
@@ -343,9 +485,9 @@ body.chat-aberto .fabs{display:none}
   <div class="wrap topo-in">
     <a class="logo" href="#topo"><span class="logo-marca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V21M7 21H17M12 6H5M12 6H19M5 6L2.8 12H7.2L5 6ZM19 6L16.8 12H21.2L19 6ZM2.8 12C2.8 13.7 3.7 15 5 15C6.3 15 7.2 13.7 7.2 12M16.8 12C16.8 13.7 17.7 15 19 15C20.3 15 21.2 13.7 21.2 12"/></svg></span><span>Helena Prado Advocacia<small>Imobiliário & família · Búzios</small></span></a>
     <nav class="nav" aria-label="Navegação do modelo">
-      <a href="#ofertas">Áreas de atuação</a><a href="#como-funciona">Como funciona</a><a href="#avaliacoes">Avaliações</a><a href="#onde-fica">Onde fica</a>
+      <a href="#ofertas">Áreas de atuação</a><a href="#reservar">Reservar</a><a href="#como-funciona">Como funciona</a><a href="#avaliacoes">Avaliações</a><a href="#onde-fica">Onde fica</a>
     </nav>
-    <a class="btn btn-wa btn-sm topo-cta" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+    <a class="btn btn-wa btn-sm topo-cta" href="#reservar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
   </div>
 </header>
 
@@ -357,7 +499,7 @@ body.chat-aberto .fabs{display:none}
         <h1>Comprou, vendeu ou herdou imóvel em Búzios? <em>Segurança jurídica</em> sem juridiquês.</h1>
         <p class="lead">Advocacia imobiliária e de família com explicação clara, prazos reais e honorários combinados por escrito antes de começar. Agende sua consulta inicial e entenda exatamente onde você está.</p>
         <div class="hero-acoes">
-          <a class="btn btn-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
+          <a class="btn btn-wa" href="#reservar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
           <a class="btn btn-ghost" href="#ofertas">Ver áreas de atuação<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13.5 6L19.5 12L13.5 18"/></svg></a>
         </div>
         <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L14.6 8.6L20.7 9.4L16.2 13.6L17.5 19.7L12 16.6L6.5 19.7L7.8 13.6L3.3 9.4L9.4 8.6Z" fill="currentColor" stroke="none"/></svg>4,9 · avaliação de exemplo</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Honorários por escrito</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20C3.6 16.8 6 15 9 15C12 15 14.4 16.8 15 20M16 5.4C17.7 6.1 19 7.8 19 9.8M17.6 15.4C19.6 16.2 20.8 17.8 21.2 20"/></svg>Atendimento online</span></div>
@@ -385,50 +527,81 @@ body.chat-aberto .fabs{display:none}
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11L12 3.5L20.5 11M5.5 9.5V20.5H18.5V9.5"/></svg></div>
           <h3>Compra e venda de imóveis</h3>
           <p>Análise de matrícula, certidões e contrato antes da assinatura, para você não comprar problema junto com o imóvel.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Análise de matrícula e certidões</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Contrato revisado antes da assinatura</span></div>
           <div class="preco"><strong>Consulta inicial</strong><span>análise do caso</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</button>
         </article>
         <article class="card reveal">
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H14L19 8V21H6V3Z"/><path d="M14 3V8H19M9 13H16M9 17H16"/></svg></div>
           <h3>Inventário e herança</h3>
           <p>Inventário em cartório ou judicial, com divisão de bens conduzida com clareza e cuidado com a família.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Cartório ou judicial</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Condução com clareza para a família</span></div>
           <div class="preco"><strong>Consulta inicial</strong><span>análise do caso</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</button>
         </article>
         <article class="card reveal">
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5L19.5 9.5M13.8 9.2L16 11.4"/></svg></div>
           <h3>Contratos de locação</h3>
           <p>Contrato sob medida para locador ou locatário, cobrança de aluguéis e ações de despejo quando necessárias.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Contrato sob medida</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Cobrança e despejo quando necessário</span></div>
           <div class="preco"><strong>Consulta inicial</strong><span>análise do caso</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</button>
         </article>
         <article class="card reveal">
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L20 5.5V11C20 16 16.5 19.4 12 21C7.5 19.4 4 16 4 11V5.5L12 3Z"/><path d="M8.8 11.8L11 14L15.2 9.6"/></svg></div>
           <h3>Regularização de imóvel</h3>
           <p>Escritura, registro e usucapião: colocamos a documentação do seu imóvel em ordem, passo a passo.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Escritura e registro</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Passo a passo documentado</span></div>
           <div class="preco"><strong>Consulta inicial</strong><span>análise do caso</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</button>
         </article>
         <article class="card reveal">
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7V12L15.5 14"/></svg></div>
           <h3>Consulta inicial (1h)</h3>
           <p>Uma hora para analisar seu caso, documentos e caminhos possíveis. Presencial em Búzios ou por vídeo.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>1 hora de análise</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Valor abatido dos honorários</span></div>
           <div class="preco"><strong>R$ 250</strong><span>abatido nos honorários</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta</button>
         </article>
         <article class="card reveal">
           <div class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20C3.6 16.8 6 15 9 15C12 15 14.4 16.8 15 20M16 5.4C17.7 6.1 19 7.8 19 9.8M17.6 15.4C19.6 16.2 20.8 17.8 21.2 20"/></svg></div>
           <h3>Consulta online</h3>
           <p>Para quem mora fora ou comprou imóvel em Búzios à distância: análise de documentos por vídeo, com o mesmo rigor.</p>
+          <div class="comodidades"><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Por vídeo, 1 hora</span><span class="comodidade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Análise de documentos à distância</span></div>
           <div class="preco"><strong>R$ 250</strong><span>por vídeo · 1h</span></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar online</a>
+          <button type="button" class="btn btn-wa btn-sm" data-reservar="5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar online</button>
         </article>
       </div>
-      <p class="nota-ilustrativa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11V16M12 7.8V8"/></svg><span>Valores de exemplo neste modelo. No seu site, entram os seus preços reais — e o cliente pede direto no seu WhatsApp, sem comissão.</span></p>
+      <p class="nota-ilustrativa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11V16M12 7.8V8"/></svg><span>Valores de exemplo neste modelo, com impostos incluídos. Toque em reservar, escolha datas e veja o total: a mensagem sai pronta, com a sua escolha preservada. No seu site, entram os seus preços reais — e o cliente pede direto no seu WhatsApp, sem comissão.</span></p>
     </div>
   </section>
 
-  <section class="secao" id="como-funciona">
+  <section class="secao" id="reservar">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Reserva direta, sem comissão</span><h2>Agende sua consulta inicial</h2><p>Escolha a área e o formato, presencial em Búzios ou por vídeo: os horários livres de exemplo aparecem na hora. Parecer jurídico, só na consulta com a advogada — o chat agenda e coleta o essencial, com sigilo.</p></div>
+      <div class="reserva reveal">
+        <div class="reserva-grade">
+          <div>
+            <div class="reserva-campos">
+              <div class="campo"><label for="res-oferta">Escolha</label><select id="res-oferta"><option value="0">Compra e venda de imóveis — Consulta inicial</option><option value="1">Inventário e herança — Consulta inicial</option><option value="2">Contratos de locação — Consulta inicial</option><option value="3">Regularização de imóvel — Consulta inicial</option><option value="4">Consulta inicial (1h) — R$ 250</option><option value="5">Consulta online — R$ 250</option></select></div>
+              <div class="campo"><label for="res-formato">Formato</label><select id="res-formato"><option value="presencial">Presencial em Búzios</option><option value="online, por vídeo">Online, por vídeo</option></select></div>
+              <div class="campo"><label for="res-data1">Data</label><input type="date" id="res-data1"></div>
+              <div class="campo"><label for="res-hora">Horário</label><select id="res-hora"></select></div>
+            </div>
+            <div style="margin-top:1.1rem"><p class="disp-titulo">Disponibilidade de exemplo — próximos 14 dias</p><div class="disp-grid" id="res-disp"></div></div>
+          </div>
+          <div>
+            <div class="resumo" id="res-resumo" aria-live="polite"></div>
+            <div class="campo" style="margin-top:1rem"><label for="res-mensagem">Mensagem pronta (é isto que o cliente envia)</label><textarea class="reserva-msg" id="res-mensagem" readonly rows="4"></textarea></div>
+            <div class="reserva-acoes"><a class="btn btn-wa" id="res-enviar" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar pelo WhatsApp de demonstração</a></div>
+            <p class="reserva-demo-nota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11V16M12 7.8V8"/></svg><span>Neste modelo, o botão abre um <strong>WhatsApp de demonstração</strong> (número fictício) já com a mensagem preenchida. No site real, o número é o do negócio e a disponibilidade vem da agenda verdadeira.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--alt" id="como-funciona">
     <div class="wrap">
       <div class="sec-cab reveal"><span class="kicker">Simples assim</span><h2>Como funciona o atendimento</h2><p>Você sabe o caminho inteiro antes de decidir qualquer coisa.</p></div>
       <div class="passos">
@@ -445,7 +618,7 @@ body.chat-aberto .fabs{display:none}
     </div>
   </section>
 
-  <section class="secao secao--alt" id="avaliacoes">
+  <section class="secao" id="avaliacoes">
     <div class="wrap">
       <div class="sec-cab reveal"><span class="kicker">Quem já veio</span><h2>Quem já foi atendido, conta</h2><p>Avaliações de exemplo: é assim que as opiniões reais dos seus clientes apareceriam no seu site.</p></div>
       <div class="avaliacoes">
@@ -456,7 +629,7 @@ body.chat-aberto .fabs{display:none}
     </div>
   </section>
 
-  <section class="secao" id="onde-fica">
+  <section class="secao secao--alt" id="onde-fica">
     <div class="wrap">
       <div class="sec-cab reveal"><span class="kicker">Onde fica</span><h2>Escritório na Armação, atendimento para todo o Brasil</h2><p>Presencial com hora marcada ou por vídeo, de onde você estiver.</p></div>
       <div class="onde">
@@ -475,9 +648,21 @@ body.chat-aberto .fabs{display:none}
         <div class="info-lista">
           <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5C12 21.5 5 15.6 5 9.8C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.8C19 15.6 12 21.5 12 21.5Z"/><circle cx="12" cy="10" r="2.8"/></svg><div><h3>Endereço</h3><p>Av. José Bento Ribeiro Dantas, 1.200 — Armação, Armação dos Búzios/RJ (endereço de exemplo)</p></div></div>
           <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7V12L15.5 14"/></svg><div><h3>Horários</h3><p>Segunda a sexta, das 9h às 18h · Consultas com hora marcada</p></div></div>
-          <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5C21 16.2 17 20 12 20C10.6 20 9.2 19.7 8 19.1L3 20L4 15.3C3.3 14.1 3 12.8 3 11.5C3 6.8 7 3 12 3C17 3 21 6.8 21 11.5Z"/><path d="M8.5 10.5H15.5M8.5 13.5H12.5"/></svg><div><h3>Atendimento rápido</h3><p>Chat aqui na página 24 horas para agendar e tirar dúvidas gerais. No site real, a atendente de IA agenda e coleta o essencial — parecer jurídico, só na consulta com a advogada.</p></div></div>
-          <a class="btn btn-brand reveal" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
+          <div class="info-item reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5C21 16.2 17 20 12 20C10.6 20 9.2 19.7 8 19.1L3 20L4 15.3C3.3 14.1 3 12.8 3 11.5C3 6.8 7 3 12 3C17 3 21 6.8 21 11.5Z"/><path d="M8.5 10.5H15.5M8.5 13.5H12.5"/></svg><div><h3>Atendimento rápido</h3><p>A IA responde na hora, 24 horas, para agendar e tirar dúvidas gerais — parecer jurídico, só na consulta com a advogada. A confirmação humana da agenda acontece em horário comercial (seg–sex, 9h–18h).</p></div></div>
+          <a class="btn btn-brand reveal" href="#reservar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="politicas">
+    <div class="wrap">
+      <div class="sec-cab reveal"><span class="kicker">Sem letra miúda</span><h2>Políticas claras, antes de você fechar</h2><p>Cancelamento, pagamento, preço final e o que acontece se algo mudar — tudo aqui, sem precisar perguntar.</p></div>
+      <div class="politicas">
+        <article class="politica reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Consulta inicial e honorários</h3><p>A consulta inicial de 1 hora custa R$ 250 (exemplo), presencial ou por vídeo, e é abatida dos honorários se você seguir com o caso. Honorários de cada serviço são fechados por escrito após a análise, sem surpresa.</p></article>
+        <article class="politica reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Remarcação e no-show</h3><p>Remarque grátis até 24h antes pelo WhatsApp. Não comparecer sem avisar retém o valor da consulta, porque o horário fica bloqueado para você.</p></article>
+        <article class="politica reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Sigilo e documentos</h3><p>Tudo o que você compartilha é sigiloso, como manda a ética da advocacia. Documentos são trocados por canal seguro, e você recebe a lista exata do que levar já no agendamento.</p></article>
+        <article class="politica reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5L10.5 15L16 9"/></svg>Atendimento online</h3><p>Muitos clientes compram ou herdam imóveis em Búzios morando fora: análise de documentos e reuniões por vídeo, com o mesmo rigor do presencial.</p></article>
       </div>
     </div>
   </section>
@@ -490,6 +675,7 @@ body.chat-aberto .fabs{display:none}
         <details><summary>Vocês atendem online?</summary><p>Sim. Muitos clientes compram ou herdam imóveis em Búzios morando fora. A análise de documentos e as reuniões acontecem por vídeo, com o mesmo rigor do atendimento presencial.</p></details>
         <details><summary>Quais documentos levo para comprar um imóvel?</summary><p>Para uma análise completa: matrícula atualizada do imóvel, certidões do vendedor e a minuta do contrato, se já houver. Na consulta, eu te passo a lista exata para o seu caso.</p></details>
         <details><summary>Quanto tempo leva um inventário?</summary><p>Depende: inventário em cartório, com todos de acordo, pode levar de 2 a 4 meses. Judicial, com divergências, leva mais. Na consulta, eu estimo o prazo do seu caso com base nos documentos.</p></details>
+        <details><summary>Posso remarcar a consulta?</summary><p>Pode, grátis até 24h antes pelo WhatsApp. Se não comparecer sem avisar, o valor da consulta é retido, porque o horário fica bloqueado para você.</p></details>
       </div>
     </div>
   </section>
@@ -499,7 +685,17 @@ body.chat-aberto .fabs{display:none}
       <div class="cta-final reveal">
         <h2>Antes de assinar, entenda onde você está.</h2>
         <p>Agende sua consulta inicial e receba uma análise clara do seu caso, sem compromisso de continuar.</p>
-        <a class="btn btn-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
+        <a class="btn btn-wa" href="#reservar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Agendar consulta inicial</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--alt">
+    <div class="wrap">
+      <div class="caravela-cta reveal">
+        <h2>Este é um modelo da Caravela. O seu pode ser assim.</h2>
+        <p>Site rápido, com reserva que preserva a escolha do cliente, chat que entende datas e preços, e informações organizadas para o Google e para os agentes de IA. Quer um site assim para o seu negócio em Búzios?</p>
+        <a class="btn btn-brand" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg>Falar com a Caravela — quero um site assim</a>
       </div>
     </div>
   </section>
@@ -512,14 +708,14 @@ body.chat-aberto .fabs{display:none}
       <p>Av. José Bento Ribeiro Dantas, 1.200 — Armação, Armação dos Búzios/RJ (endereço de exemplo)<br>Segunda a sexta, das 9h às 18h · Consultas com hora marcada</p>
     </div>
     <div class="modelo-nota">
-      <p><strong>Modelo demonstrativo Caravela.</strong> Helena Prado Advocacia é um negócio fictício: nome, preços e avaliações são exemplos de como o seu site pode ficar. No site real, o chat de IA atende de verdade, 24 horas, com as informações do seu negócio.</p>
+      <p><strong>Modelo demonstrativo Caravela.</strong> Helena Prado Advocacia é um negócio fictício: nome, preços e avaliações são exemplos de como o seu site pode ficar. No site real, a IA atende na hora, 24 horas, com as informações do seu negócio — e a confirmação humana acontece no horário de funcionamento.</p>
       <p style="margin-top:.6rem"><a href="../pagina-sites-campeã.html">Voltar para a página de sites da Caravela</a> · <a href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener">Quero um site assim para o meu negócio</a></p>
     </div>
   </div>
 </footer>
 
 <div class="fabs">
-  <a class="fab-wa" href="https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg></a>
+  <a class="fab-wa" href="#reservar" aria-label="Ir para a reserva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.4 2.3 14.7 2.8 15.9L2 22L8.1 21.2C9.3 21.7 10.6 22 12 22Z"/><path d="M8.6 12.4L9.5 11.3C9.8 10.8 10.3 10.4 10.3 9.8C10.3 9.7 10.2 9 10 7.6C9.9 7 9.4 7 9 7C8.4 7 8.1 7 7.8 7.1C7.5 7.3 7.1 7.8 7 8.1C7 8.4 7 8.6 7.1 9.1C7.5 10.9 8.5 12.6 9.9 14.1C11.4 15.5 13.1 16.5 14.9 16.9C15.3 17 15.6 17 15.9 17C16.2 16.9 16.7 16.5 16.9 16.2C17 15.9 17 15.6 17 15C17 14.6 16.9 14.1 16.4 14C15 13.8 14.3 13.7 14.2 13.7C13.6 13.7 13.2 14.2 12.7 14.5L11.6 15.4"/></svg></a>
   <button class="fab-chat" id="abrirChat" type="button" aria-haspopup="dialog"><span class="ponto" aria-hidden="true"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5C21 16.2 17 20 12 20C10.6 20 9.2 19.7 8 19.1L3 20L4 15.3C3.3 14.1 3 12.8 3 11.5C3 6.8 7 3 12 3C17 3 21 6.8 21 11.5Z"/><path d="M8.5 10.5H15.5M8.5 13.5H12.5"/></svg>Pergunte aqui</button>
 </div>
 
@@ -539,30 +735,354 @@ body.chat-aberto .fabs{display:none}
 </section>
 
 <script>
-const CHAT = {"saudacao": "Olá! Sou o atendimento automático do escritório <strong>Helena Prado Advocacia</strong>. Posso te ajudar a agendar a consulta inicial e explicar como funciona o atendimento. Parecer sobre o seu caso, só na consulta com a advogada. Como posso ajudar?", "rapidas": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"], "fallback": "Boa pergunta! Nesta demonstração eu respondo o principal: agendamento, áreas de atuação, atendimento online e valores da consulta. Sobre o seu caso específico, a análise é feita na consulta inicial. Quer que eu agende? Chama no <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.", "intents": [{"k": ["agendar", "consulta", "marcar", "atendimento"], "r": "Vamos agendar! A consulta inicial dura 1 hora, presencial na Armação ou por vídeo, e custa <strong>R$ 250</strong> (exemplo), abatidos dos honorários se você seguir com o caso. Chama no <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> que a gente encontra o melhor horário. Prefere presencial ou online?", "q": ["Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["areas", "atua", "especialidade", "servicos", "faz"], "r": "Atuamos com <strong>compra e venda de imóveis</strong> (análise de matrícula e contrato), <strong>inventário e herança</strong>, <strong>contratos de locação</strong> e <strong>regularização de imóveis</strong> em Búzios e região. Seu caso é de qual área?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["online", "video", "distancia", "moro fora", "remoto"], "r": "Atendemos online sim — muitos clientes compram ou herdam imóveis em Búzios morando fora. A consulta e a análise de documentos acontecem por vídeo, com o mesmo rigor do presencial. Quer agendar a sua?", "q": ["Agendar consulta", "Quanto custa a consulta?"]}, {"k": ["quanto custa", "preco", "honorarios", "valor", "cobra"], "r": "A consulta inicial custa <strong>R$ 250</strong> (exemplo) e é abatida dos honorários se você seguir com o caso. Os honorários de cada serviço são combinados <strong>por escrito</strong> depois da análise do seu caso — sem surpresa no caminho.", "q": ["Agendar consulta", "Áreas de atuação"]}, {"k": ["comprar", "compra", "vender", "imovel", "contrato", "matricula"], "r": "Na compra de imóvel, o essencial é analisar a <strong>matrícula atualizada</strong>, as certidões do vendedor e o contrato <em>antes</em> de assinar — é aí que os problemas aparecem. Na consulta inicial, a Dra. Helena analisa o seu caso e te mostra os riscos e o caminho. Quer agendar?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["inventario", "heranca", "faleceu", "herdeiro"], "r": "Sinto muito pela sua perda. O inventário pode ser feito em cartório (quando todos estão de acordo) ou judicial. Na consulta inicial, analisamos os documentos e estimamos prazo e custos do seu caso, com tudo explicado com calma. Posso agendar?", "q": ["Agendar consulta", "Quanto custa a consulta?"]}, {"k": ["documentos", "levar", "preciso", "papel"], "r": "Depende do caso, mas em geral: documento de identidade, CPF e os papéis do imóvel ou do processo (matrícula, contrato, certidões). Ao agendar, a gente te passa a lista exata para você não perder viagem.", "q": ["Agendar consulta", "Áreas de atuação"]}, {"k": ["onde", "endereco", "escritorio", "fica"], "r": "O escritório fica na <strong>Av. José Bento Ribeiro Dantas, 1.200 — Armação</strong>, com atendimento de segunda a sexta, das 9h às 18h, sempre com hora marcada. Também atendemos por vídeo. Quer agendar?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "hey"], "r": "Olá! Que bom te ver por aqui. Posso te ajudar com preços, horários, localização e reservas. O que você procura?", "q": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["whatsapp", "humano", "atendente", "pessoa", "falar com alguem", "telefone", "ligar"], "r": "Claro! Você pode falar direto no WhatsApp: <a href=\"https://wa.me/5522992661065?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20para%20advogada%20%28Helena%20Prado%20Advocacia%29%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20%5Bmodelo-site%5D\" target=\"_blank\" rel=\"noopener\">chamar agora</a>. Se preferir, continuo te ajudando por aqui.", "q": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["obrigado", "obrigada", "valeu", "brigado"], "r": "Por nada! Se precisar de mais alguma coisa — preço, horário, reserva — é só perguntar. Te espero em Búzios!", "q": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["tchau", "ate mais", "fui"], "r": "Até logo! Quando quiser, estou por aqui 24 horas. Bom passeio por Búzios!", "q": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["pix", "cartao", "pagamento", "paga como", "aceita pix", "aceita cartao", "formas de pagamento"], "r": "Aceitamos Pix, cartão de crédito e débito. No Pix, a confirmação é na hora. Quer que eu te passe mais alguma informação?", "q": ["Agendar consulta", "Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}]};
-function normalizar(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\s]/g," ");}
-function responderChat(texto){
-  const t = " " + normalizar(texto) + " ";
-  let melhor = null, melhorPontos = 0;
-  for(const intent of CHAT.intents){
-    let pontos = 0;
-    for(const k of intent.k){ const nk = normalizar(k); if(t.includes(" " + nk)) pontos += 10 + nk.length; }
-    if(pontos > melhorPontos){ melhorPontos = pontos; melhor = intent; }
+const CHAT = {"saudacao": "Olá! Sou o atendimento automático do escritório <strong>Helena Prado Advocacia</strong>. Posso te ajudar a agendar a consulta inicial e explicar como funciona o atendimento. Parecer sobre o seu caso, só na consulta com a advogada. Como posso ajudar?", "rapidas": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"], "fallback": "Boa pergunta! Nesta demonstração eu respondo o principal: agendamento, áreas de atuação, atendimento online e valores da consulta. Sobre o seu caso específico, a análise é feita na consulta inicial. Quer que eu agende? Chama no <a href=\"https://wa.me/5522900000000?text=Ol%C3%A1%2C%20Helena%20Prado%20Advocacia%21%20Vim%20pelo%20site%20e%20quero%20atendimento.%20%28mensagem%20de%20demonstra%C3%A7%C3%A3o%20do%20modelo%20Caravela%29\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.", "intents": [{"k": ["agendar", "consulta", "marcar", "atendimento"], "r": "Vamos agendar! A consulta inicial dura 1 hora, presencial na Armação ou por vídeo, e custa <strong>R$ 250</strong> (exemplo), abatidos dos honorários se você seguir com o caso. Chama no <a href=\"https://wa.me/5522900000000?text=Ol%C3%A1%2C%20Helena%20Prado%20Advocacia%21%20Vim%20pelo%20site%20e%20quero%20atendimento.%20%28mensagem%20de%20demonstra%C3%A7%C3%A3o%20do%20modelo%20Caravela%29\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> que a gente encontra o melhor horário. Prefere presencial ou online?", "q": ["Áreas de atuação", "Atende online?", "Quanto custa a consulta?"]}, {"k": ["areas", "atua", "especialidade", "servicos", "faz"], "r": "Atuamos com <strong>compra e venda de imóveis</strong> (análise de matrícula e contrato), <strong>inventário e herança</strong>, <strong>contratos de locação</strong> e <strong>regularização de imóveis</strong> em Búzios e região. Seu caso é de qual área?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["online", "video", "distancia", "moro fora", "remoto"], "r": "Atendemos online sim — muitos clientes compram ou herdam imóveis em Búzios morando fora. A consulta e a análise de documentos acontecem por vídeo, com o mesmo rigor do presencial. Quer agendar a sua?", "q": ["Agendar consulta", "Quanto custa a consulta?"]}, {"k": ["quanto custa", "preco", "honorarios", "valor", "cobra"], "r": "A consulta inicial custa <strong>R$ 250</strong> (exemplo) e é abatida dos honorários se você seguir com o caso. Os honorários de cada serviço são combinados <strong>por escrito</strong> depois da análise do seu caso — sem surpresa no caminho.", "q": ["Agendar consulta", "Áreas de atuação"]}, {"k": ["comprar", "compra", "vender", "imovel", "contrato", "matricula"], "r": "Na compra de imóvel, o essencial é analisar a <strong>matrícula atualizada</strong>, as certidões do vendedor e o contrato <em>antes</em> de assinar — é aí que os problemas aparecem. Na consulta inicial, a Dra. Helena analisa o seu caso e te mostra os riscos e o caminho. Quer agendar?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["inventario", "heranca", "faleceu", "herdeiro"], "r": "Sinto muito pela sua perda. O inventário pode ser feito em cartório (quando todos estão de acordo) ou judicial. Na consulta inicial, analisamos os documentos e estimamos prazo e custos do seu caso, com tudo explicado com calma. Posso agendar?", "q": ["Agendar consulta", "Quanto custa a consulta?"]}, {"k": ["documentos", "levar", "preciso", "papel"], "r": "Depende do caso, mas em geral: documento de identidade, CPF e os papéis do imóvel ou do processo (matrícula, contrato, certidões). Ao agendar, a gente te passa a lista exata para você não perder viagem.", "q": ["Agendar consulta", "Áreas de atuação"]}, {"k": ["onde", "endereco", "escritorio", "fica"], "r": "O escritório fica na <strong>Av. José Bento Ribeiro Dantas, 1.200 — Armação</strong>, com atendimento de segunda a sexta, das 9h às 18h, sempre com hora marcada. Também atendemos por vídeo. Quer agendar?", "q": ["Agendar consulta", "Atende online?"]}, {"k": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "hey"], "r": "Olá! Que bom te ver por aqui. Posso te ajudar com preços, horários, localização e reservas. O que você procura?", "q": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"]}, {"k": ["whatsapp", "humano", "atendente", "pessoa", "falar com alguem", "telefone", "ligar"], "r": "Claro! Você pode falar direto no WhatsApp: <a href=\"https://wa.me/5522900000000?text=Ol%C3%A1%2C%20Helena%20Prado%20Advocacia%21%20Vim%20pelo%20site%20e%20quero%20atendimento.%20%28mensagem%20de%20demonstra%C3%A7%C3%A3o%20do%20modelo%20Caravela%29\" target=\"_blank\" rel=\"noopener\">chamar agora</a>. Se preferir, continuo te ajudando por aqui.", "q": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"]}, {"k": ["obrigado", "obrigada", "valeu", "brigado"], "r": "Por nada! Se precisar de mais alguma coisa — preço, horário, reserva — é só perguntar. Te espero em Búzios!", "q": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"]}, {"k": ["tchau", "ate mais", "fui"], "r": "Até logo! Quando quiser, estou por aqui 24 horas. Bom passeio por Búzios!", "q": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"]}, {"k": ["pix", "cartao", "pagamento", "paga como", "aceita pix", "aceita cartao", "formas de pagamento"], "r": "Aceitamos Pix, cartão de crédito e débito. No Pix, a confirmação é na hora. Quer que eu te passe mais alguma informação?", "q": ["Agendar consulta online", "Quanto custa a consulta?", "Áreas de atuação", "Atende online?"]}]};
+const DADOS = {"slug": "profissionais-liberais", "nome": "Helena Prado Advocacia", "waDemo": "5522900000000", "etica": "advocacia", "ofertas": [{"nome": "Compra e venda de imóveis", "preco": null, "precoTxt": "Consulta inicial", "unidade": "análise do caso", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": true, "precoFixo": false, "chaves": ["compra", "venda", "imovel"], "comodidades": ["Análise de matrícula e certidões", "Contrato revisado antes da assinatura"]}, {"nome": "Inventário e herança", "preco": null, "precoTxt": "Consulta inicial", "unidade": "análise do caso", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": true, "precoFixo": false, "chaves": ["inventario", "heranca"], "comodidades": ["Cartório ou judicial", "Condução com clareza para a família"]}, {"nome": "Contratos de locação", "preco": null, "precoTxt": "Consulta inicial", "unidade": "análise do caso", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": true, "precoFixo": false, "chaves": ["locacao", "aluguel", "contrato"], "comodidades": ["Contrato sob medida", "Cobrança e despejo quando necessário"]}, {"nome": "Regularização de imóvel", "preco": null, "precoTxt": "Consulta inicial", "unidade": "análise do caso", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": true, "precoFixo": false, "chaves": ["regularizacao", "escritura", "usucapiao"], "comodidades": ["Escritura e registro", "Passo a passo documentado"]}, {"nome": "Consulta inicial (1h)", "preco": 250.0, "precoTxt": "R$ 250", "unidade": "abatido nos honorários", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": false, "precoFixo": false, "chaves": ["consulta inicial", "consulta"], "comodidades": ["1 hora de análise", "Valor abatido dos honorários"]}, {"nome": "Consulta online", "preco": 250.0, "precoTxt": "R$ 250", "unidade": "por vídeo · 1h", "aPartir": false, "reservavel": true, "capacidade": null, "vagas": null, "horarios": null, "tamanhos": null, "requerAvaliacao": false, "precoFixo": false, "chaves": ["online", "video"], "comodidades": ["Por vídeo, 1 hora", "Análise de documentos à distância"]}], "reserva": {"tipo": "agendamento", "ofertaPadrao": 4, "precoAvaliacao": 250, "fechadoDias": [0, 6], "slots": ["9h", "10h", "11h", "14h", "15h", "16h", "17h"], "politicaCancel": "Remarcação gratuita até 24h antes. No-show (não comparecer sem avisar): o valor da consulta é retido. O valor da consulta inicial é abatido dos honorários se você seguir com o caso.", "campos": ["oferta", "formato", "data1", "hora"], "rotulos": {"data1": "Data", "hora": "Horário", "formato": "Formato"}, "titulo": "Agende sua consulta inicial", "apoio": "Escolha a área e o formato, presencial em Búzios ou por vídeo: os horários livres de exemplo aparecem na hora. Parecer jurídico, só na consulta com a advogada — o chat agenda e coleta o essencial, com sigilo.", "botao": "Agendar pelo WhatsApp de demonstração"}};
+const RES = DADOS.reserva;
+const DIAS_SEM = ["dom","seg","ter","qua","qui","sex","sáb"];
+const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+function normalizar(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\s\/]/g," ");}
+function fmtBRL(v){ if(v==null) return ""; const s = v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2}); return "R$ " + (Number.isInteger(v) ? s.replace(/,00$/,"") : s); }
+function hoje0(){ const d=new Date(); d.setHours(0,0,0,0); return d; }
+function addDias(d,n){ const x=new Date(d); x.setDate(x.getDate()+n); return x; }
+function isoD(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function fmtD(d){ return DIAS_SEM[d.getDay()] + ", " + String(d.getDate()).padStart(2,"0") + "/" + String(d.getMonth()+1).padStart(2,"0"); }
+function fmtDcurta(d){ return String(d.getDate()).padStart(2,"0") + "/" + String(d.getMonth()+1).padStart(2,"0"); }
+function hashStr(s){ let h=2166136261; for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619); } return (h>>>0)/4294967295; }
+function dataValida(dia,mes){ const h=hoje0(); let d=new Date(h.getFullYear(),mes-1,dia); if(d < addDias(h,-60)) d=new Date(h.getFullYear()+1,mes-1,dia); return d; }
+function proximaSexta(){ const h=hoje0(); let delta=(5-h.getDay()+7)%7; return addDias(h,delta); }
+function parseDatas(t){
+  let inicio=null, fim=null, noites=null;
+  const mNoites = t.match(/(\d+)\s*noites?/); if(mNoites) noites=parseInt(mNoites[1],10);
+  let m = t.match(/(\d{1,2})\s*a\s*(\d{1,2})\/(\d{1,2})/);
+  if(m){ inicio=dataValida(+m[1],+m[3]); fim=dataValida(+m[2],+m[3]); }
+  if(!inicio){ m=t.match(/(\d{1,2})\/(\d{1,2})\s*a\s*(\d{1,2})\/(\d{1,2})/); if(m){ inicio=dataValida(+m[1],+m[2]); fim=dataValida(+m[3],+m[4]); } }
+  if(!inicio){ const todas=[...t.matchAll(/(\d{1,2})\/(\d{1,2})/g)]; if(todas.length>=2){ inicio=dataValida(+todas[0][1],+todas[0][2]); fim=dataValida(+todas[1][1],+todas[1][2]); } else if(todas.length===1){ inicio=dataValida(+todas[0][1],+todas[0][2]); } }
+  if(!inicio){ const mn=t.match(/(\d{1,2})\s+de\s+(janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)/); if(mn){ const mes=MESES.map(x=>normalizar(x)).indexOf(mn[2])+1; inicio=dataValida(+mn[1],mes); } }
+  if(!inicio && /fim de semana/.test(t)){ inicio=proximaSexta(); fim=addDias(inicio,2); }
+  if(!inicio){ const nomesDia={"domingo":0,"segunda":1,"terca":2,"quarta":3,"quinta":4,"sexta":5,"sabado":6}; const mdia=t.match(/\b(domingo|segunda|terca|quarta|quinta|sexta|sabado)\b/); if(mdia){ const alvo=nomesDia[mdia[1]]; let delta=(alvo-hoje0().getDay()+7)%7; if(delta===0) delta=7; inicio=addDias(hoje0(),delta); if(alvo===6) fim=addDias(inicio,1); } }
+  if(!inicio && /\bamanha\b/.test(t)){ inicio=addDias(hoje0(),1); }
+  if(!inicio && /\bhoje\b/.test(t)){ inicio=hoje0(); }
+  if(!inicio && /semana que vem/.test(t)){ inicio=addDias(hoje0(),7); }
+  if(!inicio){ const md=t.match(/daqui a (\d+) dias?/); if(md) inicio=addDias(hoje0(),+md[1]); }
+  if(inicio && !fim){ fim = addDias(inicio, noites || (RES.tipo==="noites" ? 2 : 0)); }
+  if(inicio && fim && fim<=inicio && RES.tipo==="noites"){ fim=addDias(inicio, noites||1); }
+  if(inicio && fim) noites=Math.max(1, Math.round((fim-inicio)/86400000));
+  return {inicio, fim, noites};
+}
+function parsePessoas(t){
+  let m=t.match(/(\d+)\s*(pessoas|adultos|hospedes|convidados)/); if(m) return +m[1];
+  m=t.match(/somos\s*(\d+)/); if(m) return +m[1];
+  m=t.match(/familia de\s*(\d+)/); if(m) return +m[1];
+  m=t.match(/para\s*(\d+)\s*(pessoas)?\b/); if(m && +m[1]<=30) return +m[1];
+  if(/\bcasal\b/.test(t)) return 2;
+  if(/sozinho|sozinha/.test(t)) return 1;
+  return null;
+}
+function parseCriancas(t){ const m=t.match(/(\d+)\s*criancas?/); return m?+m[1]:0; }
+function parseHora(t){ const m=t.match(/\b(\d{1,2})h(\d{2})?\b/); if(m) return m[1]+"h"+(m[2]||""); const m2=t.match(/\bas\s*(\d{1,2})\b/); return m2?m2[1]+"h":null; }
+function parseOferta(t){
+  let melhor=null, pontos=0;
+  DADOS.ofertas.forEach(function(o,i){
+    if(!o.reservavel) return;
+    let p=0;
+    (o.chaves||[]).forEach(function(k){ if(t.includes(" "+normalizar(k))) p+=10+k.length; });
+    normalizar(o.nome).split(" ").forEach(function(tok){ if(tok.length>3 && t.includes(" "+tok)) p+=tok.length; });
+    if(p>pontos){ pontos=p; melhor=i; }
+  });
+  return pontos>=5 ? melhor : null;
+}
+function vagasMax(idx){ const o=DADOS.ofertas[idx]; return o.vagas || RES.vagasPadrao || 4; }
+function disponibilidade(idx, d){
+  if((RES.fechadoDias||[]).includes(d.getDay())) return {status:"fechado", vagas:0};
+  const r=hashStr(DADOS.slug+"|"+idx+"|"+isoD(d));
+  if(r<0.16) return {status:"esgotado", vagas:0};
+  const vagas=1+Math.floor(r*vagasMax(idx));
+  return {status: vagas<=2?"poucas":"livre", vagas:vagas};
+}
+function slotsLivres(idx, d){
+  if((RES.fechadoDias||[]).includes(d.getDay())) return [];
+  const slots=(DADOS.ofertas[idx] && DADOS.ofertas[idx].horarios) || RES.slots || [];
+  return slots.filter(function(s){ return hashStr(DADOS.slug+"|slot|"+idx+"|"+isoD(d)+"|"+s) >= 0.3; });
+}
+function estoqueDemo(idx, tamanho){
+  const r=hashStr(DADOS.slug+"|estoque|"+idx+"|"+(tamanho||""));
+  return Math.floor(r*6);
+}
+function waDemoLink(msg){ return "https://wa.me/"+DADOS.waDemo+"?text="+encodeURIComponent(msg); }
+function calcular(ctx){
+  const idx = (ctx.ofertaIdx!=null ? ctx.ofertaIdx : RES.ofertaPadrao);
+  const o = DADOS.ofertas[idx];
+  const c = {idx:idx, oferta:o, linhas:[], total:null, sinal:null, ok:true, avisos:[], politica:"", mensagem:""};
+  const pessoas = ctx.pessoas || RES.pessoasPadrao || 2;
+  const criancas = ctx.criancas||0;
+  if(RES.tipo==="noites"){
+    const inicio=ctx.inicio||addDias(proximaSexta(),0), fim=ctx.fim||addDias(inicio,2);
+    const noites=Math.max(1,Math.round((fim-inicio)/86400000));
+    c.inicio=inicio; c.fim=fim; c.noites=noites; c.pessoas=pessoas;
+    if(o.capacidade && pessoas>o.capacidade){ c.ok=false; c.avisos.push("A "+o.nome+" acomoda até "+o.capacidade+" pessoas. Para "+pessoas+", veja uma opção maior."); }
+    let esgotadas=[];
+    for(let i=0;i<noites;i++){ const d=addDias(inicio,i); const disp=disponibilidade(idx,d); if(disp.status==="esgotado"||disp.status==="fechado") esgotadas.push(d); }
+    if(esgotadas.length){ c.ok=false; c.avisos.push("Na disponibilidade de exemplo, "+esgotadas.map(fmtDcurta).join(", ")+" está esgotado para a "+o.nome+"."); 
+      for(let s=1;s<=21;s++){ const ni=addDias(inicio,s); let livre=true; for(let i=0;i<noites;i++){ const dd=disponibilidade(idx,addDias(ni,i)); if(dd.status==="esgotado"||dd.status==="fechado") livre=false; } if(livre){ c.alternativa={inicio:ni,fim:addDias(ni,noites)}; break; } }
+    }
+    if(noites < (RES.minNoites||1)){ c.ok=false; c.avisos.push("Estadia mínima de "+RES.minNoites+" noite(s) neste modelo."); }
+    let total=noites*o.preco;
+    c.linhas.push(noites+" noite(s) × "+fmtBRL(o.preco)+" = "+fmtBRL(noites*o.preco));
+    (ctx.extras||[]).forEach(function(ex){ const v=ex.tipo==="pessoa"?ex.preco*pessoas:ex.preco; total+=v; c.linhas.push(ex.nome+": "+fmtBRL(v)); });
+    c.total=total; c.sinal=Math.round(total*(RES.sinalPct||0)/100);
+    const limite=addDias(inicio,-(RES.cancelDias||7));
+    c.politica = hoje0()<=limite ? "Cancelamento gratuito até "+fmtD(limite)+" (7 dias antes do check-in), com devolução integral do sinal." : "Para check-in em "+fmtDcurta(inicio)+", o cancelamento gratuito valeu até "+fmtDcurta(limite)+" e já encerrou: o sinal vira crédito para outra data em até 6 meses. No-show: sinal retido.";
+    c.mensagem="Olá, "+DADOS.nome+"! Quero reservar a "+o.nome+" de "+fmtDcurta(inicio)+" a "+fmtDcurta(fim)+" ("+noites+" noite(s)), para "+pessoas+" pessoa(s). Total de exemplo: "+fmtBRL(total)+" (sinal de "+RES.sinalPct+"%: "+fmtBRL(c.sinal)+"). Café da manhã incluso. Podem confirmar a disponibilidade? (mensagem de demonstração do modelo Caravela)";
   }
-  if(melhor) return {texto: melhor.r, rapidas: melhor.q || CHAT.rapidas};
-  return {texto: CHAT.fallback, rapidas: CHAT.rapidas};
+  else if(RES.tipo==="data_hora_pessoas"){
+    const data=ctx.inicio||addDias(hoje0(),1);
+    const disp=disponibilidade(idx,data);
+    const livres=slotsLivres(idx,data);
+    const hora=ctx.hora || livres[0] || ((o.horarios||RES.slots||[])[0]);
+    c.inicio=data; c.hora=hora; c.pessoas=pessoas; c.criancas=criancas;
+    if(disp.status==="fechado"){ c.ok=false; c.avisos.push(fmtD(data)+" é dia sem operação neste modelo."); }
+    if(disp.status==="esgotado"){ c.ok=false; c.avisos.push("Na disponibilidade de exemplo, "+fmtD(data)+" está esgotado para "+o.nome+"."); for(let s2=1;s2<=14;s2++){ const nd=addDias(data,s2); const dd=disponibilidade(idx,nd); if(dd.status==="livre"||dd.status==="poucas"){ c.alternativaData=nd; break; } } }
+    if(o.capacidade && pessoas>o.capacidade){ c.ok=false; c.avisos.push(o.nome+" comporta até "+o.capacidade+" pessoas por reserva."); }
+    if(o.precoFixo){ c.total=o.preco; c.linhas.push(o.nome+" (grupo fechado): "+fmtBRL(o.preco)); }
+    else if(o.preco!=null){ const adultos=pessoas; const totalAdultos=o.preco*adultos; const totalCriancas=criancas?Math.round(o.preco*0.5)*criancas:0; c.total=totalAdultos+totalCriancas; c.linhas.push(adultos+" pessoa(s) × "+fmtBRL(o.preco)+" = "+fmtBRL(totalAdultos)); if(criancas) c.linhas.push(criancas+" criança(s) 6–11 anos (meia) = "+fmtBRL(totalCriancas)); }
+    if(c.total!=null) c.sinal=Math.round(c.total*(RES.sinalPct||0)/100);
+    const limite=addDias(data,-1);
+    c.politica="Cancelamento gratuito até 24h antes ("+fmtD(limite)+"). Se o mar fechar ou chover forte, você escolhe remarcar ou reembolso integral. No-show sem aviso: sinal retido.";
+    c.mensagem="Olá, "+DADOS.nome+"! Quero reservar "+o.nome+" no dia "+fmtDcurta(data)+" às "+hora+", para "+pessoas+" pessoa(s)"+(criancas?" + "+criancas+" criança(s)":"")+". Total de exemplo: "+fmtBRL(c.total)+". Podem confirmar? (mensagem de demonstração do modelo Caravela)";
+  }
+  else if(RES.tipo==="mesa_pedido"){
+    const data=ctx.inicio||hoje0();
+    const livres=slotsLivres(idx,data);
+    const hora=ctx.hora || livres[0] || "20h";
+    c.inicio=data; c.hora=hora; c.pessoas=pessoas; c.qtd=ctx.qtd!=null?ctx.qtd:(ctx.mesa?pessoas:1); c.semData=!ctx.inicio && !ctx.hora;
+    if(ctx.mesa){
+      c.total=null;
+      c.linhas.push("Reserva de mesa para "+pessoas+" pessoa(s) — sem custo; você paga o que consumir.");
+      if(pessoas>8){ c.avisos.push("Grupos acima de 8: sinal de 30% do menu fechado, combinado no WhatsApp."); }
+      c.politica="Mesa guardada por 15 minutos após o horário. Cancelamento gratuito até 2h antes. Grupo acima de 8 sem aviso (no-show): sinal retido.";
+      c.mensagem="Olá, "+DADOS.nome+"! Quero reservar uma mesa para "+pessoas+" pessoa(s) no dia "+fmtDcurta(data)+" às "+hora+". Podem confirmar? (mensagem de demonstração do modelo Caravela)";
+    } else {
+      c.total=o.preco*c.qtd;
+      c.linhas.push(c.qtd+" × "+o.nome+" ("+fmtBRL(o.preco)+") = "+fmtBRL(c.total));
+      if(ctx.entrega){ c.total+=RES.taxaEntrega||0; c.linhas.push("Entrega (bairros atendidos): "+fmtBRL(RES.taxaEntrega)); }
+      c.politica="Pedido direto, sem taxa de aplicativo. Cancelamento gratuito até a cozinha começar o preparo (confirme no WhatsApp). Preços com impostos incluídos.";
+      c.mensagem="Olá, "+DADOS.nome+"! Quero pedir: "+c.qtd+" × "+o.nome+". Total de exemplo: "+fmtBRL(c.total)+(ctx.entrega?" (com entrega)":" (retirada no balcão)")+". Podem confirmar o tempo de preparo? (mensagem de demonstração do modelo Caravela)";
+    }
+  }
+  else if(RES.tipo==="agendamento"){
+    const data=ctx.inicio||addDias(hoje0(),1);
+    const livres=slotsLivres(idx,data);
+    const hora=ctx.hora || livres[0];
+    c.inicio=data; c.hora=hora; c.livres=livres;
+    if(!livres.length){ c.ok=false; c.avisos.push("Na agenda de exemplo, "+fmtD(data)+" não tem horários livres para "+o.nome+"."); for(let s2=1;s2<=14;s2++){ const nd=addDias(data,s2); if(slotsLivres(idx,nd).length){ c.alternativaData=nd; break; } } }
+    if(o.requerAvaliacao){ c.linhas.push("Primeiro passo: avaliação ("+fmtBRL(RES.precoAvaliacao||80)+", abatida do tratamento). O valor final de "+o.nome+" é fechado após a avaliação."); c.total=RES.precoAvaliacao||80; }
+    else if(o.preco!=null){ c.total=o.preco; c.linhas.push(o.nome+": "+(o.aPartir?"a partir de ":"")+fmtBRL(o.preco)+(o.aPartir?" (fecha após diagnóstico/avaliação)":"")); }
+    else { c.linhas.push(o.nome+": valor fechado após avaliação no dia, sem surpresa."); }
+    c.politica=RES.politicaCancel||"Remarcação gratuita até o prazo informado no agendamento.";
+    const alvo=o.requerAvaliacao?"avaliação para "+o.nome:o.nome;
+    c.mensagem="Olá, "+DADOS.nome+"! Quero agendar "+alvo+" no dia "+fmtDcurta(data)+(hora?" às "+hora:"")+(ctx.formato?" ("+ctx.formato+")":"")+(ctx.bairro?" — bairro: "+ctx.bairro:"")+(ctx.urgente?" — é urgente":"")+". Valor de exemplo: "+(c.total!=null?fmtBRL(c.total):"a fechar na avaliação")+". Podem confirmar? (mensagem de demonstração do modelo Caravela)";
+  }
+  else if(RES.tipo==="quantidade"){
+    const qtd=ctx.qtd||1; const tamanho=ctx.tamanho||((o.tamanhos||["Único"])[0]);
+    const est=estoqueDemo(idx,tamanho);
+    c.qtd=qtd; c.tamanho=tamanho; c.estoque=est;
+    if(est<=0){ c.ok=false; c.avisos.push("No estoque de exemplo, "+o.nome+" ("+tamanho+") está esgotado agora."); c.alternativaTamanhos=(o.tamanhos||[]).filter(function(t2){ return t2!==tamanho && estoqueDemo(idx,t2)>0; }); }
+    else if(qtd>est){ c.ok=false; c.avisos.push("No estoque de exemplo restam "+est+" unidade(s) de "+o.nome+" ("+tamanho+")."); }
+    c.total=o.preco*qtd;
+    c.linhas.push(qtd+" × "+o.nome+" ("+tamanho+") = "+fmtBRL(c.total));
+    if(RES.pixDescPct){ c.totalPix=Math.round(c.total*(100-RES.pixDescPct)/100); c.linhas.push("No Pix à vista ("+RES.pixDescPct+"% off): "+fmtBRL(c.totalPix)); }
+    if(ctx.entrega){ c.total+=RES.taxaEntrega||0; c.linhas.push("Entrega em Búzios (mesmo dia): "+fmtBRL(RES.taxaEntrega)); }
+    c.politica="Reserva por 24h sem custo: você prova e só paga se levar. Troca de tamanho em até 7 dias. Preços com impostos incluídos.";
+    c.mensagem="Olá, "+DADOS.nome+"! Quero reservar "+qtd+" × "+o.nome+" (tamanho "+tamanho+"). Total de exemplo: "+fmtBRL(c.total)+". "+(ctx.entrega?"Seria para entrega em Búzios.":"Retiro na loja.")+" Podem confirmar? (mensagem de demonstração do modelo Caravela)";
+  }
+  return c;
+}
+function resumoHTML(c){
+  let h="";
+  if(c.linhas.length) h+="<ul class=\"resumo-linhas\">"+c.linhas.map(function(l){return "<li>"+l+"</li>";}).join("")+"</ul>";
+  if(c.total!=null) h+="<p class=\"resumo-total\">Total de exemplo: <strong>"+fmtBRL(c.total)+"</strong>"+(c.sinal?" · sinal de "+RES.sinalPct+"%: <strong>"+fmtBRL(c.sinal)+"</strong>":"")+" <span>(impostos incluídos)</span></p>";
+  c.avisos.forEach(function(a){ h+="<p class=\"resumo-aviso\">"+a+"</p>"; });
+  if(c.alternativa) h+="<p class=\"resumo-alt\">Alternativa livre na disponibilidade de exemplo: <strong>"+fmtD(c.alternativa.inicio)+" a "+fmtD(c.alternativa.fim)+"</strong>.</p>";
+  if(c.alternativaData) h+="<p class=\"resumo-alt\">Próxima data livre no exemplo: <strong>"+fmtD(c.alternativaData)+"</strong>.</p>";
+  if(c.alternativaTamanhos && c.alternativaTamanhos.length) h+="<p class=\"resumo-alt\">Tamanhos com estoque no exemplo: <strong>"+c.alternativaTamanhos.join(", ")+"</strong>.</p>";
+  if(c.politica) h+="<p class=\"resumo-politica\">"+c.politica+"</p>";
+  return h;
+}
+function ctxDaPergunta(texto){
+  const t=" "+normalizar(texto)+" ";
+  const datas=parseDatas(t);
+  const ctx={inicio:datas.inicio, fim:datas.fim, pessoas:parsePessoas(t), criancas:parseCriancas(t), hora:parseHora(t), ofertaIdx:parseOferta(t), extras:[]};
+  const mq=t.match(/(\d+)\s*(unidades|pecas|itens|quantidade)/); if(mq) ctx.qtd=+mq[1];
+  const mtam=texto.match(/\b(PP|P|M|G|GG)\b/); if(mtam) ctx.tamanho=mtam[1];
+  if(/entrega|delivery|entregar/.test(t)) ctx.entrega=true;
+  if(/\bmesa\b/.test(t)) ctx.mesa=true;
+  if(/urgente|urgencia|dor|vazando/.test(t)) ctx.urgente=true;
+  if(/online|video/.test(t)) ctx.formato="online, por vídeo";
+  if(/presencial/.test(t)) ctx.formato="presencial";
+  ctx.querDisp=/vaga|disponiv|tem lugar|tem horario|agenda/.test(t);
+  ctx.querPreco=/preco|quanto|valor|custa|total/.test(t);
+  ctx.querReserva=/reservar|reserva|agendar|marcar|pedir|quero|fechar/.test(t);
+  ctx.querCancel=/cancelar|cancelamento|remarcar|reembolso|desistir/.test(t);
+  ctx.querComod=/wifi|estacionamento|pet|acessib|cafe|ar-condicionado|piscina/.test(t);
+  return ctx;
+}
+function responderComposta(ctx){
+  const c=calcular(ctx);
+  const o=c.oferta;
+  let h="";
+  if(RES.tipo==="noites"){
+    if(!ctx.inicio) h+="Considerando o próximo fim de semana: ";
+    h+="<strong>"+o.nome+"</strong> · "+fmtD(c.inicio)+" a "+fmtD(c.fim)+" ("+c.noites+" noite(s)), "+c.pessoas+" pessoa(s). ";
+    h+= c.ok ? "Na disponibilidade de exemplo, há vaga para essas datas. " : "";
+  } else if(RES.tipo==="agendamento"){
+    h+="<strong>"+o.nome+"</strong> · "+fmtD(c.inicio)+(c.hora?" às "+c.hora:"")+". ";
+    if(c.livres && c.livres.length) h+="Horários livres de exemplo nesse dia: "+c.livres.join(", ")+". ";
+  } else if(RES.tipo==="quantidade"){
+    h+="<strong>"+o.nome+"</strong> ("+c.tamanho+"): "+(c.estoque>0?("restam "+c.estoque+" no estoque de exemplo. "):"esgotado no estoque de exemplo. ");
+  } else if(RES.tipo==="mesa_pedido" && ctx.mesa){
+    h+="<strong>Reserva de mesa</strong> · "+fmtD(c.inicio)+" às "+c.hora+", "+c.pessoas+" pessoa(s). ";
+  } else {
+    h+="<strong>"+o.nome+"</strong>"+(c.semData?"":" · "+fmtD(c.inicio)+(c.hora?" às "+c.hora:""))+". ";
+  }
+  if(ctx.urgente) h+="Entendi a urgência: priorizamos o atendimento de hoje, conforme a agenda. ";
+  if(ctx.querComod && o.comodidades && o.comodidades.length) h+="Comodidades: "+o.comodidades.join(" · ")+". ";
+  h+=resumoHTML(c);
+  h+="<p class=\"resumo-nota\">Disponibilidade e valores de exemplo desta demonstração — no site real, vêm da agenda/estoque verdadeiro.</p>";
+  const acao={rotulo: RES.tipo==="agendamento" ? "Agendar com esses dados" : (RES.tipo==="quantidade" ? "Reservar com esses dados" : "Reservar com esses dados"), ofertaIdx:c.idx, inicio:isoD(c.inicio||hoje0()), fim:c.fim?isoD(c.fim):null, hora:c.hora||null, pessoas:c.pessoas||null, qtd:c.qtd||null, mesa:!!ctx.mesa, entrega:!!ctx.entrega};
+  return {texto:h, rapidas:CHAT.rapidas, acao:acao};
+}
+function responderComodidades(ctx){
+  const todas=[]; DADOS.ofertas.forEach(function(o){ (o.comodidades||[]).forEach(function(c){ if(!todas.includes(c)) todas.push(c); }); });
+  let h="Temos sim — está tudo na página, por oferta: <strong>"+todas.slice(0,8).join(" · ")+"</strong>. ";
+  const comPet=DADOS.ofertas.filter(function(o){ return (o.comodidades||[]).some(function(c){ return /pet/i.test(c); }); });
+  if(comPet.length) h+="Pet: aceito em "+comPet.map(function(o){return o.nome;}).join(", ")+". ";
+  h+="Quer que eu monte uma reserva com datas e total?";
+  return {texto:h, rapidas:CHAT.rapidas};
+}
+function responderChat(texto){
+  const t=" "+normalizar(texto)+" ";
+  if(DADOS.etica==="clinica" && /diagnostico|o que eu tenho|qual remedio|antibiotico|tratamento para|devo tomar/.test(t)){
+    return {texto:"Entendo a preocupação — mas diagnóstico e indicação de remédio só podem ser feitos pelo dentista, depois de examinar você. O que eu posso fazer agora é te encaixar numa <strong>avaliação</strong> (em urgência, hoje mesmo) para aliviar e planejar o tratamento. Quer que eu veja os horários livres?", rapidas:CHAT.rapidas};
+  }
+  if(DADOS.etica==="advocacia" && /parecer|posso processar|tenho direito|vale a pena|devo assinar|o que devo fazer/.test(t)){
+    return {texto:"Sobre o seu caso específico, quem pode te orientar é a advogada, na consulta — parecer jurídico por chat não seria responsável. Na <strong>consulta inicial</strong> ela analisa seus documentos e te mostra os caminhos, com valor fechado antes. Quer que eu veja horários presenciais ou por vídeo?", rapidas:CHAT.rapidas};
+  }
+  const ctx=ctxDaPergunta(texto);
+  const temCtx = ctx.ofertaIdx!=null || ctx.inicio || ctx.querDisp || ctx.querReserva || ctx.mesa || ctx.entrega || ctx.tamanho || (ctx.querCancel && ctx.inicio) || (ctx.querPreco && (ctx.inicio||ctx.pessoas));
+  if(ctx.querComod && !ctx.inicio && !ctx.querReserva) return responderComodidades(ctx);
+  if(temCtx) return responderComposta(ctx);
+  if(ctx.querCancel){
+    const c=calcular({inicio:proximaSexta(), fim:addDias(proximaSexta(),2), pessoas:2, ofertaIdx:RES.ofertaPadrao, extras:[]});
+    return {texto:"A regra é esta: "+c.politica+" Se me disser suas datas, aplico a regra ao seu caso.", rapidas:CHAT.rapidas};
+  }
+  let melhor=null, melhorPontos=0;
+  for(const intent of CHAT.intents){
+    let pontos=0;
+    for(const k of intent.k){ const nk=normalizar(k); if(t.includes(" "+nk)) pontos+=10+nk.length; }
+    if(pontos>melhorPontos){ melhorPontos=pontos; melhor=intent; }
+  }
+  if(melhor) return {texto:melhor.r, rapidas:melhor.q||CHAT.rapidas};
+  return {texto:CHAT.fallback, rapidas:CHAT.rapidas};
 }
 if (typeof document !== "undefined") {
   document.addEventListener("DOMContentLoaded", function(){
-    // revelação suave
-    const io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("visivel"); io.unobserve(e.target);} }); }, {threshold:.12});
-    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
-    // chat
-    const painel = document.getElementById("chatPainel");
-    const msgs = document.getElementById("chatMsgs");
-    const rapidasBox = document.getElementById("chatRapidas");
-    const form = document.getElementById("chatForm");
-    const input = document.getElementById("chatInput");
+    if("IntersectionObserver" in window){
+      const io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("visivel"); io.unobserve(e.target);} }); }, {threshold:.12});
+      document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+    } else {
+      document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("visivel"); });
+    }
+    // ---------- reserva ----------
+    const $=function(id){ return document.getElementById(id); };
+    const elOferta=$("res-oferta"), elData1=$("res-data1"), elData2=$("res-data2"), elHora=$("res-hora"), elPessoas=$("res-pessoas"), elQtd=$("res-qtd"), elCriancas=$("res-criancas"), elTamanho=$("res-tamanho"), elEntrega=$("res-entrega"), elMesa=$("res-mesa"), elFormato=$("res-formato"), elBairro=$("res-bairro"), elUrgente=$("res-urgente");
+    const elDisp=$("res-disp"), elResumo=$("res-resumo"), elMsg=$("res-mensagem"), elEnviar=$("res-enviar");
+    function dataDoInput(el){ if(!el||!el.value) return null; const p=el.value.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
+    function setInputData(el,d){ if(el&&d) el.value=isoD(d); }
+    function extrasSelecionados(){
+      const out=[]; document.querySelectorAll("[data-extra]:checked").forEach(function(ch){ const ex=(RES.extras||[])[+ch.getAttribute("data-extra")]; if(ex) out.push(ex); }); return out;
+    }
+    function ctxDoPainel(){
+      const idx=+elOferta.value;
+      const ctx={ofertaIdx:idx, inicio:dataDoInput(elData1), fim:dataDoInput(elData2), hora:elHora?elHora.value:null, pessoas:elPessoas?+elPessoas.value:null, qtd:elQtd?+elQtd.value:null, criancas:elCriancas?+elCriancas.value:0, tamanho:elTamanho?elTamanho.value:null, entrega:elEntrega?elEntrega.checked:false, mesa:elMesa?elMesa.checked:false, formato:elFormato?elFormato.value:null, bairro:elBairro?elBairro.value:null, urgente:elUrgente?elUrgente.checked:false, extras:extrasSelecionados()};
+      if(RES.tipo==="mesa_pedido" && !ctx.mesa) ctx.qtd=ctx.pessoas;
+      if(RES.tipo==="noites" && ctx.inicio && !ctx.fim) ctx.fim=addDias(ctx.inicio,2);
+      if(RES.tipo==="noites" && ctx.inicio && ctx.fim && ctx.fim<=ctx.inicio) ctx.fim=addDias(ctx.inicio,1);
+      return ctx;
+    }
+    function renderDisp(){
+      if(!elDisp) return;
+      const idx=+elOferta.value; const h=hoje0(); let html="";
+      for(let i=0;i<14;i++){
+        const d=addDias(h,i); let rotulo="", classe="";
+        if(RES.tipo==="agendamento"){
+          const livres=slotsLivres(idx,d);
+          if((RES.fechadoDias||[]).includes(d.getDay())){ rotulo="fechado"; classe="disp--fechado"; }
+          else if(!livres.length){ rotulo="lotado"; classe="disp--esgotado"; }
+          else { rotulo=livres.length+" horários"; classe=livres.length<=2?"disp--poucas":"disp--livre"; }
+        } else if(RES.tipo==="quantidade"){
+          const est=estoqueDemo(idx, elTamanho?elTamanho.value:null);
+          rotulo = i===0 ? (est>0? est+" em estoque":"esgotado") : "—"; classe = est>0?"disp--livre":"disp--esgotado";
+          if(i>0){ html+="<span class=\"disp-dia disp--neutro\"><strong>"+fmtDcurta(d)+"</strong><small>estoque de hoje</small></span>"; continue; }
+        } else {
+          const disp=disponibilidade(idx,d);
+          if(disp.status==="fechado"){ rotulo="fechado"; classe="disp--fechado"; }
+          else if(disp.status==="esgotado"){ rotulo="esgotado"; classe="disp--esgotado"; }
+          else { rotulo=disp.vagas+" "+(RES.rotuloVagas||"vagas"); classe=disp.status==="poucas"?"disp--poucas":"disp--livre"; }
+        }
+        html+="<button type=\"button\" class=\"disp-dia "+classe+"\" data-dia=\""+isoD(d)+"\" "+((classe==="disp--esgotado"||classe==="disp--fechado")?"disabled":"")+" aria-label=\""+fmtD(d)+": "+rotulo+"\"><strong>"+DIAS_SEM[d.getDay()]+" "+fmtDcurta(d)+"</strong><small>"+rotulo+"</small></button>";
+      }
+      elDisp.innerHTML=html;
+      elDisp.querySelectorAll("[data-dia]").forEach(function(b){ b.addEventListener("click", function(){ const p=b.getAttribute("data-dia").split("-"); const d=new Date(+p[0],+p[1]-1,+p[2]); setInputData(elData1,d); if(elData2 && RES.tipo==="noites") setInputData(elData2, addDias(d,2)); atualizar(); }); });
+    }
+    function renderHorarios(){
+      if(!elHora) return;
+      const idx=+elOferta.value; const d=dataDoInput(elData1)||hoje0();
+      const livres=slotsLivres(idx,d);
+      const todos=(DADOS.ofertas[idx].horarios)||RES.slots||[];
+      const atual=elHora.value;
+      elHora.innerHTML=todos.map(function(s){ const livre=livres.includes(s); return "<option value=\""+s+"\""+(livre?"":" disabled")+">"+s+(livre?"":" — ocupado (exemplo)")+"</option>"; }).join("");
+      if(atual && livres.includes(atual)) elHora.value=atual; else if(livres.length) elHora.value=livres[0];
+    }
+    function renderTamanhos(){
+      if(!elTamanho) return;
+      const o=DADOS.ofertas[+elOferta.value];
+      const atualT=elTamanho.value;
+      elTamanho.innerHTML=(o.tamanhos||["Único"]).map(function(t){ const est=estoqueDemo(+elOferta.value,t); return "<option value=\""+t+"\">"+t+(est>0?" ("+est+" em estoque de exemplo)":" (esgotado no exemplo)")+"</option>"; }).join("");
+      if(atualT && (o.tamanhos||[]).includes(atualT)) elTamanho.value=atualT;
+    }
+    function atualizar(){
+      renderHorarios(); renderTamanhos(); renderDisp();
+      const c=calcular(ctxDoPainel());
+      elResumo.innerHTML=resumoHTML(c);
+      elMsg.value=c.mensagem;
+      elEnviar.href=waDemoLink(c.mensagem);
+      elEnviar.classList.toggle("btn--inativo", !c.ok);
+      elEnviar.setAttribute("aria-disabled", c.ok?"false":"true");
+    }
+    function aplicarAcao(a){
+      if(!a) return;
+      elOferta.value=String(a.ofertaIdx);
+      if(a.inicio){ const p=a.inicio.split("-"); setInputData(elData1,new Date(+p[0],+p[1]-1,+p[2])); }
+      if(a.fim && elData2){ const p=a.fim.split("-"); setInputData(elData2,new Date(+p[0],+p[1]-1,+p[2])); }
+      if(a.pessoas && elPessoas) elPessoas.value=a.pessoas;
+      if(a.qtd && elQtd) elQtd.value=a.qtd;
+      if(elMesa) elMesa.checked=!!a.mesa;
+      if(elEntrega) elEntrega.checked=!!a.entrega;
+      atualizar();
+      if(a.hora && elHora){ const opt=[...elHora.options].find(function(o){return o.value===a.hora && !o.disabled;}); if(opt) elHora.value=a.hora; atualizar(); }
+      const alvo=document.getElementById("reservar"); if(alvo && alvo.scrollIntoView) alvo.scrollIntoView({behavior:"smooth"});
+    }
+    if(elOferta){
+      elOferta.value=String(RES.ofertaPadrao||0);
+      const ini=RES.tipo==="noites"?proximaSexta():addDias(hoje0(),1);
+      setInputData(elData1, ini); if(elData2) setInputData(elData2, addDias(ini,2));
+      [elOferta,elData1,elData2,elHora,elPessoas,elQtd,elCriancas,elTamanho,elEntrega,elMesa,elFormato,elBairro,elUrgente].forEach(function(el){ if(el) el.addEventListener("change", atualizar); });
+      document.querySelectorAll("[data-extra]").forEach(function(ch){ ch.addEventListener("change", atualizar); });
+      document.querySelectorAll("[data-reservar]").forEach(function(b){ b.addEventListener("click", function(){ aplicarAcao({ofertaIdx:+b.getAttribute("data-reservar")}); }); });
+      atualizar();
+    }
+    // ---------- chat ----------
+    const painel = $("chatPainel"), msgs = $("chatMsgs"), rapidasBox = $("chatRapidas"), form = $("chatForm"), input = $("chatInput");
     let abriu = false;
     function rolar(){ msgs.scrollTop = msgs.scrollHeight; }
     function bolha(texto, tipo){
@@ -586,6 +1106,12 @@ if (typeof document !== "undefined") {
       setTimeout(function(){
         const r = responderChat(textoUsuario);
         dig.innerHTML = r.texto;
+        if(r.acao){
+          const b=document.createElement("button");
+          b.type="button"; b.className="msg-acao"; b.textContent=r.acao.rotulo;
+          b.addEventListener("click", function(){ fecharChat(); aplicarAcao(r.acao); });
+          dig.appendChild(b);
+        }
         mostrarRapidas(r.rapidas);
         rolar();
       }, espera);
@@ -603,7 +1129,7 @@ if (typeof document !== "undefined") {
       painel.setAttribute("aria-hidden","false");
       if(!abriu){
         abriu = true;
-        bolha("Isto é uma <strong>demonstração</strong> do atendimento automático. No site real, a atendente de IA responde de verdade, 24 horas, com as informações do seu negócio.", "demo");
+        bolha("Isto é uma <strong>demonstração</strong> do atendimento automático: disponibilidade e valores são de exemplo, e os botões de reserva usam um WhatsApp de demonstração. No site real, a IA atende 24 horas com os dados verdadeiros do negócio — e a confirmação humana acontece no horário de funcionamento.", "demo");
         const dig = bolha('<span class="digitando"><i></i><i></i><i></i></span>', "bot");
         setTimeout(function(){ dig.innerHTML = CHAT.saudacao; mostrarRapidas(CHAT.rapidas); rolar(); }, 800);
       }
@@ -614,13 +1140,14 @@ if (typeof document !== "undefined") {
       document.body.classList.remove("chat-aberto");
       painel.setAttribute("aria-hidden","true");
     }
-    document.getElementById("abrirChat").addEventListener("click", abrirChat);
-    document.getElementById("fecharChat").addEventListener("click", fecharChat);
+    $("abrirChat").addEventListener("click", abrirChat);
+    $("fecharChat").addEventListener("click", fecharChat);
     document.querySelectorAll("[data-abrir-chat]").forEach(function(el){ el.addEventListener("click", function(ev){ ev.preventDefault(); abrirChat(); }); });
     document.addEventListener("keydown", function(ev){ if(ev.key === "Escape") fecharChat(); });
     form.addEventListener("submit", function(ev){ ev.preventDefault(); const v = input.value; input.value = ""; enviar(v); });
   });
 }
+
 </script>
 </body>
 </html>
